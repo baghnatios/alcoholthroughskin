@@ -31,17 +31,12 @@ class ProfileFit:
                 self.candidates.append((factor, inv))
 
     def fit(self, Y):
-        from scipy.optimize import nnls
-
         best = np.full(Y.shape[-1], np.inf)
         estimates = np.empty((self.candidates[0][1].basis.shape[0], Y.shape[-1]))
         choices = np.zeros(Y.shape[-1])
         for factor, inv in self.candidates:
             z = inv.whiten(Y)
-            rhs = inv.transform @ z
-            co = np.stack(
-                [nnls(inv.R, np.ascontiguousarray(v))[0] for v in rhs.T], axis=1
-            )
+            co = inv.coefficients(z)
             residual = z - inv.A @ co
             # Effective dimension of unconstrained smoother is an upper proxy under positivity.
             # GCV discourages finer grids fitting sample noise; no source truth used.

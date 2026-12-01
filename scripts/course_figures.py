@@ -709,6 +709,7 @@ def figures():
 
 def render(out):
     out.mkdir(exist_ok=True, parents=True)
+    # Write every format from one Figure object so axes and labels agree.
     catalog = []
     for name, fig, topic, source in figures():
         for ext in ["png", "svg", "pdf"]:

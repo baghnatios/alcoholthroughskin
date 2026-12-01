@@ -7,6 +7,8 @@ from scipy.linalg import eigh_tridiagonal
 
 from alcohol_diffusion.transport import Parameters
 
+from .backend import native_backend
+
 
 @dataclass(frozen=True)
 class Layer:
@@ -43,19 +45,23 @@ class Slab:
         ).T
         self.depth = np.cumsum(dx) - dx / 2
         self.partition = partition
+        # Fick flux in u=C/K: add one half-cell resistance from each material.
         half = dx / (2 * diffusivity * partition)
         internal = 1 / (half[:-1] + half[1:])
         self.base = 1 / half[0]
         self.surface = 1 / (half[-1] + 1 / contact)
+        # Stored ethanol per unit area is (K*dx) times the cell potential u.
         self.mass = dx * partition
         self.chamber = chamber
         self.outlet = self.surface
         if chamber:
+            # Vg*Kg/A multiplies chamber du/dt; Qg*Kg/A sets removal by exchange.
             internal = np.r_[internal, self.surface]
             self.mass = np.r_[self.mass, p.V_g * p.K_g / p.area]
             self.outlet = p.Q_g * p.K_g / p.area
         self.scale = p.K_g if chamber else self.surface
         self.root = np.sqrt(self.mass)
+        # Scale by sqrt(storage) to turn the coupled balance into a symmetric system.
         diagonal = -(np.r_[self.base, internal] + np.r_[internal, self.outlet])
         self.rates, self.modes = eigh_tridiagonal(
             diagonal / self.mass, internal / (self.root[:-1] * self.root[1:])
@@ -100,6 +106,12 @@ class Slab:
         step = np.expm1(self.rates * dt) / self.rates
         basal = self.base * self.modes[0] / self.root[0]
         outer = self.outlet * self.modes[-1] / self.root[-1]
+        native = native_backend()
+        if native is not None:
+            # Advance all modes before transforming back to cells with a single matrix multiply.
+            modes = native.modal_history(decay, step * basal, step * outer, v, b, a)
+            u[1:] = (modes[1:] @ self.modes.T) / self.root
+            return u
         for k in range(1, len(b)):
             v = decay * v + step * (basal * b[k - 1] + outer * a[k - 1])
             u[k] = (self.modes @ v) / self.root

@@ -20,15 +20,21 @@ def extrema(response, y, sigma, times, alpha=0.05, slope=0.003, cap=0.18, modes=
     LP infeasibility certifies exclusion only inside this declared finite basis.
     """
     n = len(times)
+    # Linear constraints bound every sensor residual and every source slope.
+    # Knot bounds below also cap the concentration and prevent negative BAC.
     der = np.diff(np.eye(n), axis=0)
     limit = norm.isf(alpha / (2 * len(y))) * np.broadcast_to(sigma, len(y))
     A = np.vstack((response, -response, der, -der))
     b = np.r_[y + limit, -y + limit, slope * np.diff(times), slope * np.diff(times)]
+    # Integrating each basis once turns exposure into a linear objective.
+    # The minimizer and maximizer are explicit competing curves.
     auc = np.trapezoid(np.eye(n), times, axis=0)
     fits = []
     for mode in [None] if modes is None else modes:
         matrix, upper = A, b
         if mode is not None:
+            # If requested, test each possible unimodal peak knot by
+            # requiring an increase before it and a decrease after it.
             order = np.vstack((-der[:mode], der[mode:]))
             matrix = np.vstack((A, order))
             upper = np.r_[b, np.zeros(n - 1)]

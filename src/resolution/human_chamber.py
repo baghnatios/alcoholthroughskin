@@ -25,6 +25,8 @@ def designs(cfg, t):
         k = slab.kernel(60, len(t))
         dc = slab.kernel(60, 1441).sum()
         k = k / dc
+        # The last design column captures decay from an initial equilibrium.
+        # It gives pre-window ethanol somewhere to go besides a fictitious peak.
         kernels[f] = np.column_stack([apply_kernel(k, basis), 1 - np.cumsum(k)])
     return basis, curvature, kernels
 
@@ -46,6 +48,7 @@ def predictors(cfg, episodes, split, context):
     basis, curvature, kernels = designs(cfg, t)
     rows = []
     for e in episodes:
+        # Preserve the original participant group when visits have suffixes.
         group = e["pid"].split("-")[0]
         for bt, target in zip(e["breath_time"], e["breath"]):
             end = np.searchsorted(e["time"] + 30.0, bt + 90 * 60, side="right")
@@ -64,6 +67,8 @@ def predictors(cfg, episodes, split, context):
             at = (bt - e["time"][end - len(t)]) / 60.0
             if not 119 <= at <= 122:
                 continue
+            # Same availability mask and data horizon for every method.
+            # The breath reading scores this time; it is not an input to this inverse.
             good = np.isfinite(window)
             for lag in cfg["human_lags_min"]:
                 row[f"shift_{lag}"] = np.interp(

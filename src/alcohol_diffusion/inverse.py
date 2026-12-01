@@ -6,6 +6,7 @@ from scipy.signal import fftconvolve
 def linear_basis(times, spacing=600.):
     t=np.asarray(times,float)
     knots=np.r_[np.arange(t[0],t[-1],spacing),t[-1]]
+    # Each hat function is one possible source shape with one unit knot.
     eye=np.eye(len(knots))
     return knots,np.column_stack([np.interp(t,knots,e) for e in eye])
 
@@ -14,6 +15,8 @@ def response_matrix(model,times,spacing=600.,normalize=True):
     if not np.allclose(dt,dt[0]):raise ValueError('uniform time grid required')
     knots,P=linear_basis(t,spacing)
     h=model.kernel(dt[0],len(t),normalize)
+    # Column j is the wrist response to basis curve j. Linearity lets the
+    # inverse form any candidate prediction with a matrix-vector product.
     G=fftconvolve(P,h[:,None],axes=0)[:len(t)]
     return knots,P,G
 
@@ -38,6 +41,8 @@ def reconstruct(model,times,observed,gain=1.,offset=0.,regularization=1.,spacing
     D=np.diff(np.eye(len(knots)),n=2,axis=0)
     if initial:D=np.pad(D,((0,0),(0,1)))
     R=np.eye(X.shape[1]);R[-1,-1]=0 if initial else 1
+    # Stack the data residual and penalties as rows of one least-squares
+    # system. Padding D above exempts the initial-equilibrium term from curvature.
     A=np.vstack([X[mask]/np.sqrt(mask.sum()),np.sqrt(regularization/max(1,len(D)))*D,np.sqrt(ridge/len(knots))*R])
     rhs=np.r_[y[mask]/np.sqrt(mask.sum()),np.zeros(len(D)+len(R))]
     fit=lsq_linear(A,rhs,bounds=(0,upper),method='bvls',tol=1e-9,max_iter=300)

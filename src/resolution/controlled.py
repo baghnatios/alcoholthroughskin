@@ -67,6 +67,8 @@ def run(cfg, out, guarded=False):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=False)
     t = np.arange(0, 542, 2.0)
+    # Score against actual source maxima on a fine grid. Nominal pulse
+    # spacing alone does not guarantee that the combined source has two peaks.
     fine = np.arange(0, 540.25, 0.25)
     sep = [-1, *cfg["separations_min"]]
     width, amplitude = cfg["pulse_width_min"], cfg["pulse_amplitude_g_dl"]
@@ -111,6 +113,8 @@ def run(cfg, out, guarded=False):
                         axis=1,
                     )
 
+                # Tune delay, smoothing and scale on a development draw.
+                # Threshold calibration and challenge trials have separate seeds.
                 dev = np.random.default_rng([cfg["seed"], 2, cadence])
                 idx = dev.integers(1, len(sep), 96)
                 train = clean[obs][:, idx] + sigma * noise(
@@ -189,6 +193,8 @@ def run(cfg, out, guarded=False):
                             timed = False
                             dt = np.full(2, np.nan)
                             dh = dt.copy()
+                            # Timing and height are separate endpoints.
+                            # Only compare matched ordered peaks after a two-peak call.
                             if len(loc) == count == 2:
                                 dt = loc - truth[j]
                                 dh = np.interp(loc, t[ok], curve[ok]) - np.interp(

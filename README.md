@@ -37,10 +37,23 @@ py -3.12 -m venv .venv
 
 If PowerShell blocks activation, run each subsequent command with `.\.venv\Scripts\python.exe` in place of `python`. For a different output location, pass `--out PATH` to the figure script.
 
+## Run the C++ solver and benchmark
+
+The figure and experiment workflow uses the threaded C++ solver when available and retains a SciPy reference. Install a C++17 compiler (Xcode Command Line Tools on macOS, GCC or Clang on Linux, or Visual Studio Build Tools on Windows). Then, on macOS or Linux, from the activated environment:
+
+```sh
+BME307_BUILD_NATIVE=1 python -m pip install --no-deps -e .
+BME307_BACKEND=cpp python -m pytest -q
+python scripts/benchmark.py --threads 8 --batches 1 16 64 320 1024
+```
+
+The benchmark times the same input batches on SciPy, one C++ worker, and up to eight C++ workers, and checks numerical agreement. On the tested Mac the 320-trial inverse batch ran in about 0.95 ms with eight C++ workers versus 39.7 ms in SciPy in the first benchmark. See the [optimization and code walkthrough](docs/solver.md) for the equations, implementation choices, and measurement protocol.
+
 ## What is in the repo
 
 | Location | What it contains |
 | --- | --- |
+| `cpp/solver.cpp` | C++17 batched nonnegative least squares and exact modal time stepping |
 | `src/alcohol_diffusion/` | Layered finite-volume solver, preparation code, and Ege’s starting estimator |
 | `src/resolution/` | Controlled recovery, alternative histories, human benchmarks, calibration, and sensor experiments |
 | `scripts/` | Figure generation, study runners, and numerical comparisons |

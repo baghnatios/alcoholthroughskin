@@ -11,12 +11,12 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy.linalg import cholesky, solve_triangular
-from scipy.optimize import nnls
 from scipy.signal import fftconvolve, lfilter
 from threadpoolctl import threadpool_limits
 
 from alcohol_diffusion.transport import bac_to_molar
 
+from .backend import BatchNNLS
 from .histories import history, matched, peaks
 from .physics import skin
 
@@ -39,10 +39,12 @@ class Inverter:
     """Whitened joint positive spline fit, with time-scaled curvature penalty."""
 
     def __init__(self, t, obs, kernels, sigma, rho, shared, spacing=10.0, penalty=0.16):
+        # Each column is the piecewise-linear source from a unit knot amplitude.
         knots = np.r_[np.arange(t[0], t[-1], spacing), t[-1]]
         self.basis = np.column_stack(
             [np.interp(t, knots, v) for v in np.eye(len(knots))]
         )
+        # Whitening puts channels and time samples on a comparable noise scale.
         count = len(kernels)
         corr = (1 - shared) * np.eye(count) + shared * np.ones((count, count))
         self.mix = np.linalg.inv(cholesky(corr, lower=True))
@@ -51,6 +53,7 @@ class Inverter:
             raise ValueError("Expected at least two ordered observation indices")
         self.scale = sigma
         self.rho = (rho ** (steps / steps.min()))[:, None]
+        # Pass every basis curve through the forward model once and keep sampled rows.
         columns = np.stack([apply_kernel(k, self.basis)[obs] for k in kernels])
         A = self.whiten(columns)
         # Integrated squared curvature approximated on uneven knot grid.
@@ -60,10 +63,12 @@ class Inverter:
         # fixed units convention: source measured in g/dL, time in minutes
         regularizer = curve * (10**1.5 / 0.005) * np.sqrt(penalty)
         self.A = A
+        # A compact triangular factor shares the penalized design across trials.
         self.R = cholesky(
             A.T @ A + regularizer.T @ regularizer + 1e-8 * np.eye(len(knots))
         )
         self.transform = solve_triangular(self.R.T, A.T, lower=True)
+        self.solver = BatchNNLS(self.R)
 
     def whiten(self, x):
         z = np.einsum("ab,btk->atk", self.mix, x) / self.scale
@@ -71,11 +76,11 @@ class Inverter:
         return z.reshape(-1, x.shape[-1])
 
     def fit(self, y):
-        rhs = self.transform @ self.whiten(y)
-        coef = np.column_stack(
-            [nnls(self.R, np.ascontiguousarray(v))[0] for v in rhs.T]
-        )
-        return self.basis @ coef
+        return self.basis @ self.coefficients(self.whiten(y))
+
+    def coefficients(self, whitened):
+        """Fit knot coefficients for each trial with the same forward operator."""
+        return self.solver.solve(self.transform @ whitened)
 
 
 def noise(rng, shape, rho):

@@ -58,6 +58,8 @@ class TransportModel:
         if boundary not in ('chamber','flux'): raise ValueError('boundary must be chamber or flux')
         if len(cells)!=2 or any(int(n)!=n or n<1 for n in cells): raise ValueError('two positive cell counts required')
         self.boundary, self.capillary, self.cells = boundary, capillary, tuple(cells)
+        # Split each physical layer into its own depth cells. K converts between
+        # the conserved interface potential u and actual tissue concentration C.
         p=self.p; ne,ns=cells; n=ne+ns
         self.dx=np.r_[np.full(ne,p.L_e/ne),np.full(ns,p.L_s/ns)]
         self.K=np.r_[np.full(ne,p.K_e),np.full(ns,p.K_s)]
@@ -69,6 +71,8 @@ class TransportModel:
         if capillary:self.mass[0]=p.capillary_area*p.capillary_depth
         if boundary=='chamber':self.mass[-1]=p.V_g*p.K_g
         S=np.zeros((size,size)); f=np.zeros(size); self.edges=[]
+        # The same interface rate leaves cell i and enters j, which cancels
+        # internal transfers in the total mass balance.
         def edge(i,j,g):
             S[i,i]-=g;S[j,j]-=g;S[i,j]+=g;S[j,i]+=g
             self.edges.append((i,j,g))
@@ -77,10 +81,14 @@ class TransportModel:
             edge(off+j,off+j+1,p.area/r)
         base_area=p.capillary_area if capillary else p.area
         self.g_base=base_area*2*self.D[0]*self.K[0]/self.dx[0]
+        # A perfused capillary stores ethanol. Without that state, blood
+        # concentration directly drives flux into the first tissue cell.
         if capillary:
             edge(0,1,self.g_base); S[0,0]-=p.blood_flow;f[0]=p.blood_flow
         else:S[0,0]-=self.g_base;f[0]=self.g_base
         self.g_surface=p.area/(self.dx[-1]/(2*self.D[-1]*self.K[-1])+1/p.H)
+        # The chamber stores gas-phase ethanol and vents Q_g*C_g. The flux
+        # boundary instead absorbs ethanol without adding a chamber state.
         if boundary=='chamber':
             edge(off+n-1,size-1,self.g_surface);S[-1,-1]-=p.Q_g*p.K_g
         else:S[-1,-1]-=self.g_surface
@@ -131,6 +139,8 @@ class TransportModel:
         last_dt=None; factor=None
         for k,dt in enumerate(np.diff(t),1):
             if method=='backward_euler':
+                # (M - dt*S) u_new = M u_old + dt*f*b_new. Reuse the LU
+                # factorization while dt is unchanged.
                 if dt!=last_dt:factor=lu_factor(np.diag(self.mass)-dt*self.S);last_dt=dt
                 q[k]=lu_solve(factor,self.mass*q[k-1]+dt*self.f*b[k])
             elif method=='exact_zoh':
@@ -143,6 +153,8 @@ class TransportModel:
         tissue=q[:,self.tissue];surface=self.g_surface*(tissue[:,-1]-(q[:,-1] if self.boundary=='chamber' else 0))
         outflow=self.p.Q_g*self.p.K_g*q[:,-1] if self.boundary=='chamber' else surface
         storage=q@self.mass
+        # Only the external inlet and outlet can change total stored ethanol.
+        # Use the same right-end quadrature as the implicit time step.
         residual=None
         if method=='backward_euler':
             residual=storage-storage[0]-np.r_[0,np.cumsum(np.diff(t)*(inflow[1:]-outflow[1:]))]
