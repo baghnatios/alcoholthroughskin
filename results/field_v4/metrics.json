@@ -1,0 +1,64 @@
+{
+  "status": "frozen lab-to-field transfer; same study, held-out person groups for model training",
+  "all": {
+    "observations": 3384,
+    "groups": 92,
+    "macro_mae": 0.025622772946690648,
+    "pooled_mae": 0.025211982872014753,
+    "pooled_rmse": 0.027729839175120962,
+    "bias": 0.021493358693549593,
+    "baseline_macro_mae": 0.023590830997210665
+  },
+  "zero_reference": {
+    "observations": 2499,
+    "groups": 91,
+    "macro_mae": 0.027364667250010275,
+    "pooled_mae": 0.02769450176830829,
+    "pooled_rmse": 0.028930474309927297,
+    "bias": 0.02769450176830829,
+    "baseline_macro_mae": 0.025354404046903287
+  },
+  "positive_reference": {
+    "observations": 885,
+    "groups": 73,
+    "macro_mae": 0.01925863805053408,
+    "pooled_mae": 0.018202022734345222,
+    "pooled_rmse": 0.02401770870834388,
+    "bias": 0.003983012316349629,
+    "baseline_macro_mae": 0.016841212939361597
+  },
+  "high_reference_above_0_06": {
+    "observations": 115,
+    "groups": 32,
+    "macro_mae": 0.04199374924004655,
+    "pooled_mae": 0.03951345400621416,
+    "pooled_rmse": 0.04773708174293715,
+    "bias": -0.03951345400621416,
+    "baseline_macro_mae": 0.047920931663206
+  },
+  "new_groups_absent_from_lab": {
+    "observations": 382,
+    "groups": 11,
+    "macro_mae": 0.026361109722865005,
+    "pooled_mae": 0.024948980715123,
+    "pooled_rmse": 0.02679964086939538,
+    "bias": 0.022412595695667854,
+    "baseline_macro_mae": 0.02218721047653256
+  },
+  "bootstrap": {
+    "macro_mae_95_ci": [
+      0.02469302309751291,
+      0.026542843566266527
+    ],
+    "macro_rmse_95_ci": [
+      0.026967070967437265,
+      0.02922241385362462
+    ],
+    "baseline_minus_model_macro_mae_95_ci": [
+      -0.0029276030932467736,
+      -0.0010931065760708108
+    ],
+    "clusters": 92,
+    "resamples": 2000
+  }
+}

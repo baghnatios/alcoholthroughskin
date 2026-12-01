@@ -1,0 +1,25 @@
+{
+  "scope": "chronological later-session evaluation after labeled first-session calibration",
+  "rows": 1083,
+  "groups": 44,
+  "later_episodes": 50,
+  "personal_macro_mae": 0.014143992223220393,
+  "uncalibrated_macro_mae_same_rows": 0.01413336939777864,
+  "personal_pooled_rmse": 0.019633289647443146,
+  "bootstrap": {
+    "macro_mae_95_ci": [
+      0.012224248516117513,
+      0.01611523213481047
+    ],
+    "macro_rmse_95_ci": [
+      0.01662854451623967,
+      0.020869110670201117
+    ],
+    "baseline_minus_model_macro_mae_95_ci": [
+      -0.0005322674114891971,
+      0.0005698218081703681
+    ],
+    "clusters": 44,
+    "resamples": 2000
+  }
+}

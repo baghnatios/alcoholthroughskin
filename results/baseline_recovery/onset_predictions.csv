@@ -1,0 +1,11 @@
+session,source,split,max_gap,full_return,method,shift,lag_lo,lag_hi,interval_error
+027_1667145653,lab,validation,14.866666666666667,True,simultaneous,0.0,16.133333333333333,32.0,16.133333333333333
+027_1667145653,lab,validation,14.866666666666667,True,original_train,39.625,16.133333333333333,32.0,7.625
+058_1684030260,field,validation,33.0,True,simultaneous,0.0,34.0,65.0,34.0
+058_1684030260,field,validation,33.0,True,original_train,39.625,34.0,65.0,0.0
+058_1684079261,lab,validation,15.216666666666667,True,simultaneous,0.0,-8.216666666666667,8.0,0.0
+058_1684079261,lab,validation,15.216666666666667,True,original_train,39.625,-8.216666666666667,8.0,31.625
+073_1690509000,field,test,32.0,True,simultaneous,0.0,53.0,84.0,53.0
+073_1690509000,field,test,32.0,True,original_train,39.625,53.0,84.0,13.375
+084_1696202280,field,validation,49.0,True,simultaneous,0.0,14.0,64.0,14.0
+084_1696202280,field,validation,49.0,True,original_train,39.625,14.0,64.0,0.0

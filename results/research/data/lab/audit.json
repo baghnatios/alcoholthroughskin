@@ -1,0 +1,3339 @@
+{
+  "source_url": "https://osf.io/download/ev2f7/?view_only=3554401322674c3ab33cecff2b7c27c9",
+  "sha256": "c4774d764e07f81b0f6f058d0bd924868f62bd4c2ce7e0affed8cdac73c5dd9f",
+  "bytes": 709373216,
+  "raw_rows": 5390531,
+  "participants": 100,
+  "measured_breath_before_dedup": 12718,
+  "measured_breath_after_dedup": 12718,
+  "actual_lab_readings": 6351,
+  "candidate_lab_sessions": 298,
+  "included_sessions": 137,
+  "context_seconds": 7200.0,
+  "split_seed": 3072026,
+  "split_participants": {
+    "001": "test",
+    "002": "test",
+    "003": "train",
+    "004": "train",
+    "005": "train",
+    "006": "train",
+    "007": "test",
+    "008": "test",
+    "008-sac": "test",
+    "009": "train",
+    "010": "validation",
+    "011": "validation",
+    "012": "train",
+    "013": "train",
+    "014": "train",
+    "015": "train",
+    "016": "train",
+    "017": "train",
+    "017-sac": "train",
+    "018": "validation",
+    "019": "test",
+    "020": "validation",
+    "021": "train",
+    "022": "validation",
+    "023": "train",
+    "024": "train",
+    "025": "test",
+    "026": "test",
+    "027": "validation",
+    "028": "train",
+    "029": "train",
+    "030": "test",
+    "031": "train",
+    "032": "validation",
+    "033": "test",
+    "034": "train",
+    "035": "train",
+    "036": "train",
+    "037": "train",
+    "038": "train",
+    "039": "train",
+    "040": "train",
+    "041": "train",
+    "042": "test",
+    "043": "train",
+    "044": "train",
+    "045": "train",
+    "046": "train",
+    "047": "train",
+    "047-sac": "train",
+    "048": "train",
+    "049": "train",
+    "050": "test",
+    "051": "train",
+    "051-sac": "train",
+    "052": "train",
+    "053": "train",
+    "054": "train",
+    "055": "validation",
+    "056": "train",
+    "057": "validation",
+    "058": "validation",
+    "059": "validation",
+    "060": "test",
+    "061": "test",
+    "062": "validation",
+    "063": "validation",
+    "064": "train",
+    "065": "train",
+    "066": "test",
+    "067": "train",
+    "068": "test",
+    "069": "train",
+    "070": "train",
+    "070-sac": "train",
+    "071": "validation",
+    "072": "train",
+    "073": "test",
+    "074": "train",
+    "075": "validation",
+    "076": "validation",
+    "077": "train",
+    "078": "train",
+    "079": "train",
+    "080": "test",
+    "081": "validation",
+    "082": "train",
+    "083": "train",
+    "084": "validation",
+    "085": "validation",
+    "086": "train",
+    "087": "train",
+    "088": "train",
+    "089": "train",
+    "090": "train",
+    "091": "test",
+    "092": "train",
+    "093": "test",
+    "094": "train",
+    "095": "train"
+  },
+  "participant_grouping": "numeric prefix; possible -sac aliases kept together",
+  "episodes": [
+    {
+      "id": "001_lab_2",
+      "pid": "001",
+      "split": "test",
+      "t0": 1651684140.0,
+      "t1": 1651694873.0,
+      "breath_count": 18,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.059,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.47255369928400953,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "002_lab_1",
+      "pid": "002",
+      "split": "test",
+      "t0": 1655050845.0,
+      "t1": 1655071273.0,
+      "breath_count": 32,
+      "coverage": 0.9501466275659824,
+      "sensor_duplicates": 0,
+      "first_breath": 0.1,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.76592082616179,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "002_lab_2",
+      "pid": "002",
+      "split": "test",
+      "t0": 1655654023.0,
+      "t1": 1655663647.0,
+      "breath_count": 17,
+      "coverage": 0.782608695652174,
+      "sensor_duplicates": 0,
+      "first_breath": 0.042,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6084788029925187,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "003_lab_2",
+      "pid": "003",
+      "split": "train",
+      "t0": 1652456935.0,
+      "t1": 1652466038.0,
+      "breath_count": 15,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.038,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5433673469387755,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "005_lab_1",
+      "pid": "005",
+      "split": "train",
+      "t0": 1652630133.0,
+      "t1": 1652639394.0,
+      "breath_count": 16,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.048,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9974683544303797,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "005_lab_2",
+      "pid": "005",
+      "split": "train",
+      "t0": 1653237912.0,
+      "t1": 1653260134.0,
+      "breath_count": 36,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.065,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.762684124386252,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "006_lab_0",
+      "pid": "006",
+      "split": "train",
+      "t0": 1653155041.0,
+      "t1": 1653170504.0,
+      "breath_count": 24,
+      "coverage": 0.937984496124031,
+      "sensor_duplicates": 0,
+      "first_breath": 0.071,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6646586345381527,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "006_lab_2",
+      "pid": "006",
+      "split": "train",
+      "t0": 1654359688.0,
+      "t1": 1654378260.0,
+      "breath_count": 32,
+      "coverage": 0.7677419354838709,
+      "sensor_duplicates": 0,
+      "first_breath": 0.066,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5054545454545455,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "007_lab_1",
+      "pid": "007",
+      "split": "test",
+      "t0": 1656866208.0,
+      "t1": 1656887290.0,
+      "breath_count": 36,
+      "coverage": 0.8295454545454546,
+      "sensor_duplicates": 0,
+      "first_breath": 0.061,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8986486486486487,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "007_lab_2",
+      "pid": "007",
+      "split": "test",
+      "t0": 1657469145.0,
+      "t1": 1657482047.0,
+      "breath_count": 22,
+      "coverage": 0.7037037037037037,
+      "sensor_duplicates": 0,
+      "first_breath": 0.025,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6052631578947368,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "008_lab_2",
+      "pid": "008",
+      "split": "test",
+      "t0": 1657382021.0,
+      "t1": 1657392466.0,
+      "breath_count": 18,
+      "coverage": 0.8514285714285714,
+      "sensor_duplicates": 0,
+      "first_breath": 0.033,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6481927710843374,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "008-sac_lab_1",
+      "pid": "008-sac",
+      "split": "test",
+      "t0": 1658592131.0,
+      "t1": 1658608454.0,
+      "breath_count": 28,
+      "coverage": 0.7802197802197802,
+      "sensor_duplicates": 0,
+      "first_breath": 0.103,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6510721247563352,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "009_lab_1",
+      "pid": "009",
+      "split": "train",
+      "t0": 1661012359.0,
+      "t1": 1661040076.0,
+      "breath_count": 44,
+      "coverage": 0.8051948051948052,
+      "sensor_duplicates": 0,
+      "first_breath": 0.037,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6581196581196581,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "009_lab_2",
+      "pid": "009",
+      "split": "train",
+      "t0": 1661617971.0,
+      "t1": 1661627226.0,
+      "breath_count": 16,
+      "coverage": 0.9032258064516129,
+      "sensor_duplicates": 0,
+      "first_breath": 0.026,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5088607594936709,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "010_lab_0",
+      "pid": "010",
+      "split": "validation",
+      "t0": 1658078175.0,
+      "t1": 1658097140.0,
+      "breath_count": 31,
+      "coverage": 0.7981072555205048,
+      "sensor_duplicates": 0,
+      "first_breath": 0.04,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.755834829443447,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "010_lab_2",
+      "pid": "010",
+      "split": "validation",
+      "t0": 1659282718.0,
+      "t1": 1659309614.0,
+      "breath_count": 44,
+      "coverage": 0.9443207126948775,
+      "sensor_duplicates": 0,
+      "first_breath": 0.019,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7111756168359942,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "011_lab_0",
+      "pid": "011",
+      "split": "validation",
+      "t0": 1659720363.0,
+      "t1": 1659731219.0,
+      "breath_count": 18,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.035,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8432304038004751,
+      "device_ship_dates": [
+        1632459600000
+      ]
+    },
+    {
+      "id": "011_lab_2",
+      "pid": "011",
+      "split": "validation",
+      "t0": 1660925318.0,
+      "t1": 1660940452.0,
+      "breath_count": 24,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.022,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.718052738336714,
+      "device_ship_dates": [
+        1632459600000
+      ]
+    },
+    {
+      "id": "012_lab_0",
+      "pid": "012",
+      "split": "train",
+      "t0": 1662310530.0,
+      "t1": 1662325578.0,
+      "breath_count": 24,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.038,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8472505091649695,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "012_lab_1",
+      "pid": "012",
+      "split": "train",
+      "t0": 1662912582.0,
+      "t1": 1662933380.0,
+      "breath_count": 33,
+      "coverage": 0.968299711815562,
+      "sensor_duplicates": 0,
+      "first_breath": 0.028,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7666098807495741,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "013_lab_0",
+      "pid": "013",
+      "split": "train",
+      "t0": 1664128281.0,
+      "t1": 1664141498.0,
+      "breath_count": 22,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.07,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7874186550976139,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "013_lab_1",
+      "pid": "013",
+      "split": "train",
+      "t0": 1664726968.0,
+      "t1": 1664747492.0,
+      "breath_count": 33,
+      "coverage": 0.8979591836734694,
+      "sensor_duplicates": 0,
+      "first_breath": 0.117,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.614065180102916,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "014_lab_0",
+      "pid": "014",
+      "split": "train",
+      "t0": 1662831505.0,
+      "t1": 1662845856.0,
+      "breath_count": 23,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.012,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8458333333333333,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "016_lab_0",
+      "pid": "016",
+      "split": "train",
+      "t0": 1665858550.0,
+      "t1": 1665872063.0,
+      "breath_count": 21,
+      "coverage": 0.8938053097345132,
+      "sensor_duplicates": 0,
+      "first_breath": 0.072,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.628755364806867,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "017-sac_lab_0",
+      "pid": "017-sac",
+      "split": "train",
+      "t0": 1666458524.0,
+      "t1": 1666474451.0,
+      "breath_count": 25,
+      "coverage": 0.7969924812030075,
+      "sensor_duplicates": 0,
+      "first_breath": 0.026,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5513833992094862,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "018_lab_0",
+      "pid": "018",
+      "split": "validation",
+      "t0": 1663349462.0,
+      "t1": 1663367731.0,
+      "breath_count": 29,
+      "coverage": 0.9868852459016394,
+      "sensor_duplicates": 0,
+      "first_breath": 0.015,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7614678899082569,
+      "device_ship_dates": [
+        1645682400000
+      ]
+    },
+    {
+      "id": "018_lab_1",
+      "pid": "018",
+      "split": "validation",
+      "t0": 1663949376.0,
+      "t1": 1663957705.0,
+      "breath_count": 14,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.019,
+      "last_breath": 0.006,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7203166226912929,
+      "device_ship_dates": [
+        1645682400000
+      ]
+    },
+    {
+      "id": "021_lab_0",
+      "pid": "021",
+      "split": "train",
+      "t0": 1664559357.0,
+      "t1": 1664573824.0,
+      "breath_count": 23,
+      "coverage": 0.7520661157024794,
+      "sensor_duplicates": 0,
+      "first_breath": 0.068,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6576763485477178,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "022_lab_0",
+      "pid": "022",
+      "split": "validation",
+      "t0": 1667581946.0,
+      "t1": 1667594847.0,
+      "breath_count": 21,
+      "coverage": 0.6574074074074074,
+      "sensor_duplicates": 0,
+      "first_breath": 0.072,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7039473684210527,
+      "device_ship_dates": [
+        1645682400000
+      ]
+    },
+    {
+      "id": "024_lab_0",
+      "pid": "024",
+      "split": "train",
+      "t0": 1667671518.0,
+      "t1": 1667678877.0,
+      "breath_count": 12,
+      "coverage": 0.6991869918699187,
+      "sensor_duplicates": 0,
+      "first_breath": 0.006,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.4986225895316804,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "025_lab_0",
+      "pid": "025",
+      "split": "test",
+      "t0": 1670091605.0,
+      "t1": 1670104238.0,
+      "breath_count": 20,
+      "coverage": 0.7156398104265402,
+      "sensor_duplicates": 0,
+      "first_breath": 0.014,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6917960088691796,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "025_lab_1",
+      "pid": "025",
+      "split": "test",
+      "t0": 1670691802.0,
+      "t1": 1670710647.0,
+      "breath_count": 29,
+      "coverage": 0.9682539682539683,
+      "sensor_duplicates": 0,
+      "first_breath": 0.038,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7747747747747747,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "026_lab_0",
+      "pid": "026",
+      "split": "test",
+      "t0": 1665769537.0,
+      "t1": 1665782151.0,
+      "breath_count": 20,
+      "coverage": 0.6587677725118484,
+      "sensor_duplicates": 0,
+      "first_breath": 0.03,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6430155210643016,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "026_lab_2",
+      "pid": "026",
+      "split": "test",
+      "t0": 1666975455.0,
+      "t1": 1666995245.0,
+      "breath_count": 33,
+      "coverage": 0.8212121212121212,
+      "sensor_duplicates": 0,
+      "first_breath": 0.057,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5877192982456141,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "027_lab_2",
+      "pid": "027",
+      "split": "validation",
+      "t0": 1667928410.0,
+      "t1": 1667951646.0,
+      "breath_count": 36,
+      "coverage": 0.845360824742268,
+      "sensor_duplicates": 0,
+      "first_breath": 0.0,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6592356687898089,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "029_lab_0",
+      "pid": "029",
+      "split": "train",
+      "t0": 1673203195.0,
+      "t1": 1673212142.0,
+      "breath_count": 14,
+      "coverage": 0.9466666666666667,
+      "sensor_duplicates": 0,
+      "first_breath": 0.034,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6923076923076923,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "030_lab_0",
+      "pid": "030",
+      "split": "test",
+      "t0": 1668277907.0,
+      "t1": 1668295466.0,
+      "breath_count": 27,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7373358348968105,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "030_lab_1",
+      "pid": "030",
+      "split": "test",
+      "t0": 1668879140.0,
+      "t1": 1668887832.0,
+      "breath_count": 15,
+      "coverage": 0.9655172413793104,
+      "sensor_duplicates": 0,
+      "first_breath": 0.0,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6363636363636364,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "031_lab_0",
+      "pid": "031",
+      "split": "train",
+      "t0": 1667582072.0,
+      "t1": 1667595736.0,
+      "breath_count": 21,
+      "coverage": 0.6491228070175439,
+      "sensor_duplicates": 0,
+      "first_breath": 0.006,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6602564102564102,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "032_lab_0",
+      "pid": "032",
+      "split": "validation",
+      "t0": 1673202816.0,
+      "t1": 1673215590.0,
+      "breath_count": 20,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.039,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6004415011037527,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "032_lab_1",
+      "pid": "032",
+      "split": "validation",
+      "t0": 1673804014.0,
+      "t1": 1673822715.0,
+      "breath_count": 31,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.061,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9855072463768116,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "033_lab_0",
+      "pid": "033",
+      "split": "test",
+      "t0": 1674324006.0,
+      "t1": 1674336981.0,
+      "breath_count": 20,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.019,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8030634573304157,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "034_lab_1",
+      "pid": "034",
+      "split": "train",
+      "t0": 1668965857.0,
+      "t1": 1668973204.0,
+      "breath_count": 12,
+      "coverage": 0.8699186991869918,
+      "sensor_duplicates": 0,
+      "first_breath": 0.0,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7520661157024794,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "035_lab_0",
+      "pid": "035",
+      "split": "train",
+      "t0": 1693158264.0,
+      "t1": 1693172661.0,
+      "breath_count": 22,
+      "coverage": 0.9125,
+      "sensor_duplicates": 0,
+      "first_breath": 0.05,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8916666666666667,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "036_lab_0",
+      "pid": "036",
+      "split": "train",
+      "t0": 1670178260.0,
+      "t1": 1670189687.0,
+      "breath_count": 18,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.016,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8863109048723898,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "036_lab_2",
+      "pid": "036",
+      "split": "train",
+      "t0": 1671384268.0,
+      "t1": 1671402717.0,
+      "breath_count": 29,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.01,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7737226277372263,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "037_lab_2",
+      "pid": "037",
+      "split": "train",
+      "t0": 1671213213.0,
+      "t1": 1671223140.0,
+      "breath_count": 16,
+      "coverage": 0.9759036144578314,
+      "sensor_duplicates": 0,
+      "first_breath": 0.014,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5024630541871922,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "039_lab_0",
+      "pid": "039",
+      "split": "train",
+      "t0": 1685900741.0,
+      "t1": 1685917703.0,
+      "breath_count": 29,
+      "coverage": 0.6819787985865724,
+      "sensor_duplicates": 0,
+      "first_breath": 0.069,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.762906309751434,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "039_lab_1",
+      "pid": "039",
+      "split": "train",
+      "t0": 1686504165.0,
+      "t1": 1686518130.0,
+      "breath_count": 21,
+      "coverage": 0.7253218884120172,
+      "sensor_duplicates": 0,
+      "first_breath": 0.041,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.638477801268499,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "039_lab_2",
+      "pid": "039",
+      "split": "train",
+      "t0": 1687107461.0,
+      "t1": 1687118275.0,
+      "breath_count": 19,
+      "coverage": 0.9447513812154696,
+      "sensor_duplicates": 0,
+      "first_breath": 0.022,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5225653206650831,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "040_lab_0",
+      "pid": "040",
+      "split": "train",
+      "t0": 1674932208.0,
+      "t1": 1674947402.0,
+      "breath_count": 25,
+      "coverage": 0.8543307086614174,
+      "sensor_duplicates": 0,
+      "first_breath": 0.059,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8076923076923077,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "041_lab_0",
+      "pid": "041",
+      "split": "train",
+      "t0": 1678472011.0,
+      "t1": 1678487524.0,
+      "breath_count": 24,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.008,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9018036072144289,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "041_lab_2",
+      "pid": "041",
+      "split": "train",
+      "t0": 1679673372.0,
+      "t1": 1679697294.0,
+      "breath_count": 36,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.009,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7605633802816901,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "042_lab_1",
+      "pid": "042",
+      "split": "test",
+      "t0": 1676220909.0,
+      "t1": 1676229518.0,
+      "breath_count": 13,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.032,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9661458333333334,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "042_lab_2",
+      "pid": "042",
+      "split": "test",
+      "t0": 1676825988.0,
+      "t1": 1676848137.0,
+      "breath_count": 34,
+      "coverage": 0.8837837837837837,
+      "sensor_duplicates": 0,
+      "first_breath": 0.048,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6737704918032786,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "043_lab_2",
+      "pid": "043",
+      "split": "train",
+      "t0": 1678557390.0,
+      "t1": 1678579615.0,
+      "breath_count": 35,
+      "coverage": 0.8113207547169812,
+      "sensor_duplicates": 0,
+      "first_breath": 0.017,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5515548281505729,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "044_lab_0",
+      "pid": "044",
+      "split": "train",
+      "t0": 1675709258.0,
+      "t1": 1675723096.0,
+      "breath_count": 21,
+      "coverage": 0.7402597402597403,
+      "sensor_duplicates": 0,
+      "first_breath": 0.016,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8195329087048833,
+      "device_ship_dates": [
+        1645682400000
+      ]
+    },
+    {
+      "id": "045_lab_0",
+      "pid": "045",
+      "split": "train",
+      "t0": 1681664866.0,
+      "t1": 1681673922.0,
+      "breath_count": 15,
+      "coverage": 0.9801324503311258,
+      "sensor_duplicates": 0,
+      "first_breath": 0.08,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5677749360613811,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "045_lab_2",
+      "pid": "045",
+      "split": "train",
+      "t0": 1682871407.0,
+      "t1": 1682886693.0,
+      "breath_count": 25,
+      "coverage": 0.7725490196078432,
+      "sensor_duplicates": 0,
+      "first_breath": 0.105,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.42828282828282827,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "046_lab_0",
+      "pid": "046",
+      "split": "train",
+      "t0": 1677437806.0,
+      "t1": 1677450564.0,
+      "breath_count": 21,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.056,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9492273730684326,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "046_lab_2",
+      "pid": "046",
+      "split": "train",
+      "t0": 1678638106.0,
+      "t1": 1678659917.0,
+      "breath_count": 36,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.073,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7814569536423841,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "047_lab_2",
+      "pid": "047",
+      "split": "train",
+      "t0": 1678641001.0,
+      "t1": 1678648602.0,
+      "breath_count": 13,
+      "coverage": 0.8661417322834646,
+      "sensor_duplicates": 0,
+      "first_breath": 0.021,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.3079019073569482,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "047-sac_lab_0",
+      "pid": "047-sac",
+      "split": "train",
+      "t0": 1677262334.0,
+      "t1": 1677274333.0,
+      "breath_count": 20,
+      "coverage": 0.92,
+      "sensor_duplicates": 0,
+      "first_breath": 0.042,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.775,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "047-sac_lab_1",
+      "pid": "047-sac",
+      "split": "train",
+      "t0": 1677863006.0,
+      "t1": 1677870257.0,
+      "breath_count": 13,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.038,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5346260387811634,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "047-sac_lab_2",
+      "pid": "047-sac",
+      "split": "train",
+      "t0": 1678469079.0,
+      "t1": 1678487742.0,
+      "breath_count": 29,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.054,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7952898550724637,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "048_lab_0",
+      "pid": "048",
+      "split": "train",
+      "t0": 1679244777.0,
+      "t1": 1679257400.0,
+      "breath_count": 19,
+      "coverage": 0.6540284360189573,
+      "sensor_duplicates": 0,
+      "first_breath": 0.0,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6895787139689579,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "049_lab_0",
+      "pid": "049",
+      "split": "train",
+      "t0": 1681059595.0,
+      "t1": 1681076998.0,
+      "breath_count": 29,
+      "coverage": 0.9072164948453608,
+      "sensor_duplicates": 0,
+      "first_breath": 0.027,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.832391713747646,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "050_lab_1",
+      "pid": "050",
+      "split": "test",
+      "t0": 1680886076.0,
+      "t1": 1680908290.0,
+      "breath_count": 36,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.066,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9378068739770867,
+      "device_ship_dates": [
+        1645682400000
+      ]
+    },
+    {
+      "id": "050_lab_2",
+      "pid": "050",
+      "split": "test",
+      "t0": 1681487733.0,
+      "t1": 1681495115.0,
+      "breath_count": 13,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.038,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.489010989010989,
+      "device_ship_dates": [
+        1645682400000
+      ]
+    },
+    {
+      "id": "051_lab_0",
+      "pid": "051",
+      "split": "train",
+      "t0": 1681578171.0,
+      "t1": 1681594623.0,
+      "breath_count": 26,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.032,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8038834951456311,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "051_lab_1",
+      "pid": "051",
+      "split": "train",
+      "t0": 1682177914.0,
+      "t1": 1682185344.0,
+      "breath_count": 13,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.027,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8186813186813187,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "051-sac_lab_0",
+      "pid": "051-sac",
+      "split": "train",
+      "t0": 1679247236.0,
+      "t1": 1679259173.0,
+      "breath_count": 19,
+      "coverage": 0.8844221105527639,
+      "sensor_duplicates": 0,
+      "first_breath": 0.052,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6150341685649203,
+      "device_ship_dates": [
+        1645768800000
+      ]
+    },
+    {
+      "id": "052_lab_0",
+      "pid": "052",
+      "split": "train",
+      "t0": 1677955141.0,
+      "t1": 1677968515.0,
+      "breath_count": 22,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.057,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8488120950323974,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "052_lab_2",
+      "pid": "052",
+      "split": "train",
+      "t0": 1679156472.0,
+      "t1": 1679176999.0,
+      "breath_count": 34,
+      "coverage": 0.9533527696793003,
+      "sensor_duplicates": 0,
+      "first_breath": 0.084,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6466552315608919,
+      "device_ship_dates": [
+        1646719200000
+      ]
+    },
+    {
+      "id": "053_lab_0",
+      "pid": "053",
+      "split": "train",
+      "t0": 1679160239.0,
+      "t1": 1679175246.0,
+      "breath_count": 23,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.011,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9042769857433809,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "053_lab_2",
+      "pid": "053",
+      "split": "train",
+      "t0": 1680363385.0,
+      "t1": 1680372620.0,
+      "breath_count": 16,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.016,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5710659898477157,
+      "device_ship_dates": [
+        1646114400000
+      ]
+    },
+    {
+      "id": "055_lab_0",
+      "pid": "055",
+      "split": "validation",
+      "t0": 1685813678.0,
+      "t1": 1685828860.0,
+      "breath_count": 24,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.02,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.979757085020243,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "055_lab_2",
+      "pid": "055",
+      "split": "validation",
+      "t0": 1687018252.0,
+      "t1": 1687026963.0,
+      "breath_count": 15,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.02,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5310880829015544,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "056_lab_0",
+      "pid": "056",
+      "split": "train",
+      "t0": 1682183484.0,
+      "t1": 1682195745.0,
+      "breath_count": 19,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.021,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8898876404494382,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "057_lab_0",
+      "pid": "057",
+      "split": "validation",
+      "t0": 1685812337.0,
+      "t1": 1685825850.0,
+      "breath_count": 21,
+      "coverage": 0.9823008849557522,
+      "sensor_duplicates": 0,
+      "first_breath": 0.025,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.869098712446352,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "057_lab_2",
+      "pid": "057",
+      "split": "validation",
+      "t0": 1686932120.0,
+      "t1": 1686951130.0,
+      "breath_count": 28,
+      "coverage": 0.8927444794952681,
+      "sensor_duplicates": 0,
+      "first_breath": 0.024,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6552962298025135,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "060_lab_0",
+      "pid": "060",
+      "split": "test",
+      "t0": 1684516227.0,
+      "t1": 1684527263.0,
+      "breath_count": 18,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.03,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8231132075471698,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "061_lab_0",
+      "pid": "061",
+      "split": "test",
+      "t0": 1682096574.0,
+      "t1": 1682110669.0,
+      "breath_count": 21,
+      "coverage": 0.9446808510638298,
+      "sensor_duplicates": 0,
+      "first_breath": 0.029,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6694736842105263,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "062_lab_0",
+      "pid": "062",
+      "split": "validation",
+      "t0": 1685122211.0,
+      "t1": 1685136508.0,
+      "breath_count": 24,
+      "coverage": 0.9330543933054394,
+      "sensor_duplicates": 0,
+      "first_breath": 0.064,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6179540709812108,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "063_lab_0",
+      "pid": "063",
+      "split": "validation",
+      "t0": 1682702563.0,
+      "t1": 1682717099.0,
+      "breath_count": 22,
+      "coverage": 0.7530864197530864,
+      "sensor_duplicates": 0,
+      "first_breath": 0.046,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7370600414078675,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "064_lab_2",
+      "pid": "064",
+      "split": "train",
+      "t0": 1688745959.0,
+      "t1": 1688765205.0,
+      "breath_count": 29,
+      "coverage": 0.7694704049844237,
+      "sensor_duplicates": 0,
+      "first_breath": 0.013,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7040998217468806,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "064_lab_3",
+      "pid": "064",
+      "split": "train",
+      "t0": 1689438335.0,
+      "t1": 1689446385.0,
+      "breath_count": 14,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.006,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.47733333333333333,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "065_lab_0",
+      "pid": "065",
+      "split": "train",
+      "t0": 1686334808.0,
+      "t1": 1686349245.0,
+      "breath_count": 22,
+      "coverage": 0.6763485477178424,
+      "sensor_duplicates": 0,
+      "first_breath": 0.0,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7234927234927235,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "066_lab_0",
+      "pid": "066",
+      "split": "test",
+      "t0": 1686504585.0,
+      "t1": 1686520335.0,
+      "breath_count": 25,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.045,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8508946322067594,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "066_lab_2",
+      "pid": "066",
+      "split": "test",
+      "t0": 1687708882.0,
+      "t1": 1687716292.0,
+      "breath_count": 13,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.032,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5879120879120879,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "068_lab_0",
+      "pid": "068",
+      "split": "test",
+      "t0": 1688317240.0,
+      "t1": 1688328145.0,
+      "breath_count": 17,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.009,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9004739336492891,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "069_lab_0",
+      "pid": "069",
+      "split": "train",
+      "t0": 1691340035.0,
+      "t1": 1691353395.0,
+      "breath_count": 21,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.033,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5745140388768899,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "069_lab_1",
+      "pid": "069",
+      "split": "train",
+      "t0": 1691943890.0,
+      "t1": 1691961875.0,
+      "breath_count": 27,
+      "coverage": 0.8766666666666667,
+      "sensor_duplicates": 0,
+      "first_breath": 0.009,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6574074074074074,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "070-sac_lab_0",
+      "pid": "070-sac",
+      "split": "train",
+      "t0": 1690044890.0,
+      "t1": 1690061950.0,
+      "breath_count": 26,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.009,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8323809523809523,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "070-sac_lab_1",
+      "pid": "070-sac",
+      "split": "train",
+      "t0": 1690647550.0,
+      "t1": 1690657135.0,
+      "breath_count": 14,
+      "coverage": 0.81875,
+      "sensor_duplicates": 0,
+      "first_breath": 0.015,
+      "last_breath": 0.059,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.42,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "070-sac_lab_2",
+      "pid": "070-sac",
+      "split": "train",
+      "t0": 1691252895.0,
+      "t1": 1691262805.0,
+      "breath_count": 17,
+      "coverage": 0.9036144578313253,
+      "sensor_duplicates": 0,
+      "first_breath": 0.024,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.45566502463054187,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "071_lab_1",
+      "pid": "071",
+      "split": "validation",
+      "t0": 1694965275.0,
+      "t1": 1694985015.0,
+      "breath_count": 31,
+      "coverage": 0.7515151515151515,
+      "sensor_duplicates": 0,
+      "first_breath": 0.038,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6789473684210526,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "072_lab_1",
+      "pid": "072",
+      "split": "train",
+      "t0": 1689955185.0,
+      "t1": 1689965060.0,
+      "breath_count": 16,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.027,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5308641975308642,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "072_lab_2",
+      "pid": "072",
+      "split": "train",
+      "t0": 1690560670.0,
+      "t1": 1690585880.0,
+      "breath_count": 40,
+      "coverage": 0.8218527315914489,
+      "sensor_duplicates": 0,
+      "first_breath": 0.035,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5869894099848714,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "073_lab_0",
+      "pid": "073",
+      "split": "test",
+      "t0": 1689527447.0,
+      "t1": 1689541280.0,
+      "breath_count": 23,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.048,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9129511677282378,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "074_lab_1",
+      "pid": "074",
+      "split": "train",
+      "t0": 1690647562.0,
+      "t1": 1690665615.0,
+      "breath_count": 28,
+      "coverage": 0.7740863787375415,
+      "sensor_duplicates": 0,
+      "first_breath": 0.015,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5878003696857671,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "075_lab_0",
+      "pid": "075",
+      "split": "validation",
+      "t0": 1691773575.0,
+      "t1": 1691786210.0,
+      "breath_count": 20,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.056,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8980044345898004,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "076_lab_0",
+      "pid": "076",
+      "split": "validation",
+      "t0": 1691859030.0,
+      "t1": 1691875970.0,
+      "breath_count": 27,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.011,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6959847036328872,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "076_lab_1",
+      "pid": "076",
+      "split": "validation",
+      "t0": 1692632790.0,
+      "t1": 1692642135.0,
+      "breath_count": 16,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7424242424242424,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "076_lab_2",
+      "pid": "076",
+      "split": "validation",
+      "t0": 1693066544.0,
+      "t1": 1693091106.0,
+      "breath_count": 38,
+      "coverage": 0.9975609756097561,
+      "sensor_duplicates": 0,
+      "first_breath": 0.03,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7415384615384616,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "077_lab_0",
+      "pid": "077",
+      "split": "train",
+      "t0": 1693673830.0,
+      "t1": 1693686530.0,
+      "breath_count": 20,
+      "coverage": 0.9009433962264151,
+      "sensor_duplicates": 0,
+      "first_breath": 0.019,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7477876106194691,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "077_lab_2",
+      "pid": "077",
+      "split": "train",
+      "t0": 1694881050.0,
+      "t1": 1694899885.0,
+      "breath_count": 28,
+      "coverage": 0.9904458598726115,
+      "sensor_duplicates": 0,
+      "first_breath": 0.044,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7256317689530686,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "078_lab_0",
+      "pid": "078",
+      "split": "train",
+      "t0": 1692463814.0,
+      "t1": 1692474890.0,
+      "breath_count": 17,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.027,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8705882352941177,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "078_lab_1",
+      "pid": "078",
+      "split": "train",
+      "t0": 1693064766.0,
+      "t1": 1693082552.0,
+      "breath_count": 27,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.025,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8808193668528864,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "079_lab_2",
+      "pid": "079",
+      "split": "train",
+      "t0": 1691771990.0,
+      "t1": 1691790965.0,
+      "breath_count": 31,
+      "coverage": 0.6971608832807571,
+      "sensor_duplicates": 0,
+      "first_breath": 0.068,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.4272890484739677,
+      "device_ship_dates": [
+        1681275600000,
+        1681880400000
+      ]
+    },
+    {
+      "id": "080_lab_2",
+      "pid": "080",
+      "split": "test",
+      "t0": 1693757139.0,
+      "t1": 1693773610.0,
+      "breath_count": 24,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.019,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7048543689320388,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "081_lab_0",
+      "pid": "081",
+      "split": "validation",
+      "t0": 1693586635.0,
+      "t1": 1693601160.0,
+      "breath_count": 23,
+      "coverage": 0.720164609053498,
+      "sensor_duplicates": 0,
+      "first_breath": 0.036,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.598343685300207,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "081_lab_1",
+      "pid": "081",
+      "split": "validation",
+      "t0": 1694191395.0,
+      "t1": 1694209705.0,
+      "breath_count": 29,
+      "coverage": 0.8758169934640523,
+      "sensor_duplicates": 0,
+      "first_breath": 0.015,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.4908424908424908,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "082_lab_0",
+      "pid": "082",
+      "split": "train",
+      "t0": 1693587179.0,
+      "t1": 1693601040.0,
+      "breath_count": 21,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.018,
+      "last_breath": 0.006,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6398305084745762,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "082_lab_2",
+      "pid": "082",
+      "split": "train",
+      "t0": 1694794588.0,
+      "t1": 1694806455.0,
+      "breath_count": 17,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.013,
+      "last_breath": 0.031,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5547945205479452,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "083_lab_1",
+      "pid": "083",
+      "split": "train",
+      "t0": 1697818655.0,
+      "t1": 1697839215.0,
+      "breath_count": 32,
+      "coverage": 0.7288629737609329,
+      "sensor_duplicates": 0,
+      "first_breath": 0.029,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5506003430531733,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "084_lab_0",
+      "pid": "084",
+      "split": "validation",
+      "t0": 1696179220.0,
+      "t1": 1696190115.0,
+      "breath_count": 16,
+      "coverage": 0.6593406593406593,
+      "sensor_duplicates": 0,
+      "first_breath": 0.0,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6587677725118484,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "085_lab_0",
+      "pid": "085",
+      "split": "validation",
+      "t0": 1695401365.0,
+      "t1": 1695414916.0,
+      "breath_count": 21,
+      "coverage": 0.6061946902654868,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.630901287553648,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "086_lab_0",
+      "pid": "086",
+      "split": "train",
+      "t0": 1694279857.0,
+      "t1": 1694293275.0,
+      "breath_count": 21,
+      "coverage": 0.7321428571428571,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7025862068965517,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "087_lab_0",
+      "pid": "087",
+      "split": "train",
+      "t0": 1696093220.0,
+      "t1": 1696105935.0,
+      "breath_count": 19,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.011,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6858407079646017,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "087_lab_2",
+      "pid": "087",
+      "split": "train",
+      "t0": 1697298872.0,
+      "t1": 1697319781.0,
+      "breath_count": 33,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7402376910016978,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "088_lab_0",
+      "pid": "088",
+      "split": "train",
+      "t0": 1696179316.0,
+      "t1": 1696190870.0,
+      "breath_count": 18,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.059,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8545034642032333,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "088_lab_1",
+      "pid": "088",
+      "split": "train",
+      "t0": 1696782885.0,
+      "t1": 1696800870.0,
+      "breath_count": 30,
+      "coverage": 0.9433333333333334,
+      "sensor_duplicates": 0,
+      "first_breath": 0.078,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8092592592592592,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "089_lab_0",
+      "pid": "089",
+      "split": "train",
+      "t0": 1695404389.0,
+      "t1": 1695413890.0,
+      "breath_count": 16,
+      "coverage": 0.779874213836478,
+      "sensor_duplicates": 0,
+      "first_breath": 0.043,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.7619047619047619,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "089_lab_1",
+      "pid": "089",
+      "split": "train",
+      "t0": 1696006977.0,
+      "t1": 1696019650.0,
+      "breath_count": 21,
+      "coverage": 0.7169811320754716,
+      "sensor_duplicates": 0,
+      "first_breath": 0.06,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.665929203539823,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "090_lab_0",
+      "pid": "090",
+      "split": "train",
+      "t0": 1696698151.0,
+      "t1": 1696714450.0,
+      "breath_count": 27,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.055,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.9140625,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "090_lab_1",
+      "pid": "090",
+      "split": "train",
+      "t0": 1697299906.0,
+      "t1": 1697321705.0,
+      "breath_count": 36,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.105,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8874172185430463,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "090_lab_2",
+      "pid": "090",
+      "split": "train",
+      "t0": 1697905870.0,
+      "t1": 1697913698.0,
+      "breath_count": 14,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5714285714285714,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "091_lab_2",
+      "pid": "091",
+      "split": "test",
+      "t0": 1699203535.0,
+      "t1": 1699214790.0,
+      "breath_count": 17,
+      "coverage": 0.851063829787234,
+      "sensor_duplicates": 0,
+      "first_breath": 0.023,
+      "last_breath": 0.045,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.40186915887850466,
+      "device_ship_dates": [
+        1681880400000
+      ]
+    },
+    {
+      "id": "092_lab_0",
+      "pid": "092",
+      "split": "train",
+      "t0": 1697994984.0,
+      "t1": 1698004570.0,
+      "breath_count": 16,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.069,
+      "last_breath": 0.007,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.8725,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "092_lab_2",
+      "pid": "092",
+      "split": "train",
+      "t0": 1699204190.0,
+      "t1": 1699221525.0,
+      "breath_count": 29,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.113,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6824196597353497,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "093_lab_1",
+      "pid": "093",
+      "split": "test",
+      "t0": 1699112975.0,
+      "t1": 1699120550.0,
+      "breath_count": 13,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.044,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5122615803814714,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "093_lab_2",
+      "pid": "093",
+      "split": "test",
+      "t0": 1699722198.0,
+      "t1": 1699744939.0,
+      "breath_count": 36,
+      "coverage": 0.7789473684210526,
+      "sensor_duplicates": 0,
+      "first_breath": 0.03,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5241935483870968,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "094_lab_2",
+      "pid": "094",
+      "split": "train",
+      "t0": 1700243510.0,
+      "t1": 1700258000.0,
+      "breath_count": 25,
+      "coverage": 1.0,
+      "sensor_duplicates": 0,
+      "first_breath": 0.069,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5456431535269709,
+      "device_ship_dates": [
+        1681275600000
+      ]
+    },
+    {
+      "id": "095_lab_0",
+      "pid": "095",
+      "split": "train",
+      "t0": 1699812252.0,
+      "t1": 1699830105.0,
+      "breath_count": 28,
+      "coverage": 0.9966442953020134,
+      "sensor_duplicates": 0,
+      "first_breath": 0.022,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.6691449814126395,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "095_lab_1",
+      "pid": "095",
+      "split": "train",
+      "t0": 1700415013.0,
+      "t1": 1700440339.0,
+      "breath_count": 40,
+      "coverage": 0.6761229314420804,
+      "sensor_duplicates": 0,
+      "first_breath": 0.019,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.5580693815987934,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    },
+    {
+      "id": "095_lab_2",
+      "pid": "095",
+      "split": "train",
+      "t0": 1701019052.0,
+      "t1": 1701027158.0,
+      "breath_count": 14,
+      "coverage": 0.9926470588235294,
+      "sensor_duplicates": 0,
+      "first_breath": 0.01,
+      "last_breath": 0.0,
+      "context_seconds": 7200.0,
+      "total_sensor_coverage": 0.39095744680851063,
+      "device_ship_dates": [
+        1683781200000
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "episode": "004_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "008-sac_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "011_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "012_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "013_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "014_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "014_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "015_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "016_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "017_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "017-sac_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "019_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "020_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "021_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "023_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "024_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "025_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "026_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "027_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "028_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "029_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "031_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "032_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "033_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "034_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "035_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "036_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "038_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "041_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "043_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "045_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "046_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "049_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "051-sac_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "052_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "054_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "056_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "057_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "058_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "060_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "061_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "062_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "063_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "064_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "065_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "066_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "067_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "068_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "069_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "070_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "071_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "073_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "074_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "075_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "077_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "078_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "079_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "080_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "081_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "082_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "083_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "084_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "084_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "085_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "086_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "087_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "088_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "089_lab_2",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "091_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "092_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "094_lab_1",
+      "reason": "fewer_than_8_readings_or_under_2_hours"
+    },
+    {
+      "episode": "001_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.08278145695364239
+    },
+    {
+      "episode": "001_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.14794520547945206
+    },
+    {
+      "episode": "002_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.3992673992673993
+    },
+    {
+      "episode": "003_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.14331210191082802
+    },
+    {
+      "episode": "003_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.19463087248322147
+    },
+    {
+      "episode": "004_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5833333333333334
+    },
+    {
+      "episode": "004_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.03134796238244514
+    },
+    {
+      "episode": "005_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.16233766233766234
+    },
+    {
+      "episode": "006_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.50920245398773
+    },
+    {
+      "episode": "007_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5931558935361216
+    },
+    {
+      "episode": "008_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.2857142857142857
+    },
+    {
+      "episode": "008_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.43034825870646765
+    },
+    {
+      "episode": "008-sac_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.28837209302325584
+    },
+    {
+      "episode": "009_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.30392156862745096
+    },
+    {
+      "episode": "010_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.4875
+    },
+    {
+      "episode": "015_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5483870967741935
+    },
+    {
+      "episode": "015_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.3293051359516616
+    },
+    {
+      "episode": "016_lab_2",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "017_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.027624309392265192
+    },
+    {
+      "episode": "017_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "017-sac_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "018_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.23425692695214106
+    },
+    {
+      "episode": "019_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.46994535519125685
+    },
+    {
+      "episode": "019_lab_2",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "020_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "020_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.06050955414012739
+    },
+    {
+      "episode": "021_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "022_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.34365325077399383
+    },
+    {
+      "episode": "022_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.3973509933774834
+    },
+    {
+      "episode": "023_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.10762331838565023
+    },
+    {
+      "episode": "023_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "024_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "027_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.2245762711864407
+    },
+    {
+      "episode": "028_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "029_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.05063291139240506
+    },
+    {
+      "episode": "030_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.34946236559139787
+    },
+    {
+      "episode": "031_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.38482384823848237
+    },
+    {
+      "episode": "033_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.3177570093457944
+    },
+    {
+      "episode": "034_lab_0",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "035_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.509090909090909
+    },
+    {
+      "episode": "037_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.32362459546925565
+    },
+    {
+      "episode": "037_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "038_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.16203703703703703
+    },
+    {
+      "episode": "038_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.029411764705882353
+    },
+    {
+      "episode": "040_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "040_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "042_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.1945392491467577
+    },
+    {
+      "episode": "043_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5023255813953489
+    },
+    {
+      "episode": "044_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "044_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.14986376021798364
+    },
+    {
+      "episode": "047_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5703971119133574
+    },
+    {
+      "episode": "047_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5398936170212766
+    },
+    {
+      "episode": "048_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.45384615384615384
+    },
+    {
+      "episode": "048_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.4437869822485207
+    },
+    {
+      "episode": "049_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.4596100278551532
+    },
+    {
+      "episode": "050_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.30980392156862746
+    },
+    {
+      "episode": "051_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.25252525252525254
+    },
+    {
+      "episode": "051-sac_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "053_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.10060975609756098
+    },
+    {
+      "episode": "054_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.30113636363636365
+    },
+    {
+      "episode": "054_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.450920245398773
+    },
+    {
+      "episode": "055_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.32612966601178783
+    },
+    {
+      "episode": "056_lab_1",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "058_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.36929460580912865
+    },
+    {
+      "episode": "058_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5953079178885631
+    },
+    {
+      "episode": "059_lab_0",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "060_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.0
+    },
+    {
+      "episode": "061_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.46875
+    },
+    {
+      "episode": "062_lab_1",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "063_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.23893805309734514
+    },
+    {
+      "episode": "064_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.1684981684981685
+    },
+    {
+      "episode": "065_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.46938775510204084
+    },
+    {
+      "episode": "067_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5764192139737991
+    },
+    {
+      "episode": "067_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.10738255033557047
+    },
+    {
+      "episode": "068_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.18996415770609318
+    },
+    {
+      "episode": "070_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.13636363636363635
+    },
+    {
+      "episode": "070_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5063291139240507
+    },
+    {
+      "episode": "071_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.3776978417266187
+    },
+    {
+      "episode": "072_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.4838709677419355
+    },
+    {
+      "episode": "073_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.1608187134502924
+    },
+    {
+      "episode": "074_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.05128205128205128
+    },
+    {
+      "episode": "075_lab_2",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.2709677419354839
+    },
+    {
+      "episode": "079_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5755102040816327
+    },
+    {
+      "episode": "080_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.37719298245614036
+    },
+    {
+      "episode": "083_lab_0",
+      "reason": "breath_gap_over_30_minutes"
+    },
+    {
+      "episode": "085_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5160349854227405
+    },
+    {
+      "episode": "086_lab_1",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5333333333333333
+    },
+    {
+      "episode": "091_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.42731277533039647
+    },
+    {
+      "episode": "093_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.2674897119341564
+    },
+    {
+      "episode": "094_lab_0",
+      "reason": "clean_sensor_coverage_below_60_percent",
+      "coverage": 0.5571428571428572
+    }
+  ],
+  "interpolated_value_counts": {
+    "non-drinking": 65808,
+    "<null>": 5323771,
+    "TRA00001_Expiwell_Final_Random.csv": 8,
+    "TRA00016_Expiwell_Final_User_Initiated.csv": 8,
+    "TRA00019_Expiwell_Final_Random.csv": 4,
+    "TRA00037_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00037_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00040_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00040_Expiwell_Final_Random.csv": 1,
+    "TRA00051_Expiwell_Final_Follow_Up.csv": 2,
+    "TRA00051_Expiwell_Final_Daily_Check-In.csv": 1,
+    "TRA00057_Expiwell_Final_User_Initiated.csv": 4,
+    "TRA00057_Expiwell_Final_Random.csv": 4,
+    "TRA00057_Expiwell_Final_Follow_Up.csv": 2,
+    "TRA00060_Expiwell_Final_Random.csv": 4,
+    "TRA00064_Expiwell_Final_Random.csv": 2,
+    "TRA00067_Expiwell_Final_User_Initiated.csv": 18,
+    "TRA00067_Expiwell_Final_Random.csv": 1,
+    "TRA00090_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00090_Expiwell_Final_User_Initiated.csv": 5,
+    "TRA00100_Expiwell_Final_Follow_Up.csv": 9,
+    "TRA00100_Expiwell_Final_Random.csv": 2,
+    "TRA00100_Expiwell_Final_User_Initiated.csv": 6,
+    "TRA00110_Expiwell_Final_Random.csv": 2,
+    "TRA00124_Expiwell_Final_User_Initiated.csv": 4,
+    "TRA00129_Expiwell_Final_User_Initiated.csv": 4,
+    "TRA00136_Expiwell_Final_Follow_Up.csv": 13,
+    "TRA00136_Expiwell_Final_Random.csv": 7,
+    "TRA00146_Expiwell_Final_Random.csv": 1,
+    "TRA00151_Expiwell_Final_Follow_Up.csv": 6,
+    "TRA00151_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00156_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00156_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00156_Expiwell_Final_Random.csv": 6,
+    "TRA00161_Expiwell_Final_User_Initiated.csv": 4,
+    "TRA00161_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00165_Expiwell_Final_User_Initiated.csv": 9,
+    "TRA00179_Expiwell_Final_Random.csv": 2,
+    "TRA00179_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00214_Expiwell_Final_User_Initiated.csv": 49,
+    "TRA00214_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00222_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00241_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00247_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00268_Expiwell_Final_Follow_Up.csv": 12,
+    "TRA00283_Expiwell_Final_Random.csv": 5,
+    "TRA00283_Expiwell_Final_User_Initiated.csv": 14,
+    "TRA00295_Expiwell_Final_User_Initiated.csv": 10,
+    "TRA00295_Expiwell_Final_Follow_Up.csv": 6,
+    "TRA00295_Expiwell_Final_Random.csv": 16,
+    "TRA00306_Expiwell_Final_User_Initiated.csv": 8,
+    "TRA00306_Expiwell_Final_Follow_Up.csv": 9,
+    "TRA00316_Expiwell_Final_Random.csv": 1,
+    "TRA00316_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00324_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00324_Expiwell_Final_Daily_Check_In.csv": 2,
+    "TRA00324_Expiwell_Final_Random.csv": 1,
+    "TRA00324_Expiwell_Final_User_Initiated.csv": 2,
+    "TRA00341_Expiwell_Final_User_Initiated.csv": 10,
+    "TRA00341_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00341_Expiwell_Final_Daily_Check_In.csv": 13,
+    "TRA00346_Expiwell_Final_Random.csv": 2,
+    "TRA00366_Expiwell_Final_User_Initiated.csv": 9,
+    "TRA00367_Expiwell_Final_User_Initiated.csv": 25,
+    "TRA00368_Expiwell_Final_User_Initiated.csv": 24,
+    "TRA00368_Expiwell_Final_Random.csv": 3,
+    "TRA00369_Expiwell_Final_Follow_Up.csv": 10,
+    "TRA00369_Expiwell_Final_Random.csv": 7,
+    "TRA00372_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00382_Expiwell_Final_Random.csv": 2,
+    "TRA00382_Expiwell_Final_Follow_Up.csv": 10,
+    "TRA00408_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00408_Qualtrics_Final_SessionSurvey.csv": 1,
+    "TRA00411_Expiwell_Final_Random.csv": 2,
+    "TRA00444_Expiwell_Final_Follow_Up.csv": 10,
+    "TRA00457_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00457_Expiwell_Final_Random.csv": 2,
+    "TRA00471_Expiwell_Final_Random.csv": 1,
+    "TRA00471_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00471_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00478_Expiwell_Final_Follow_Up.csv": 16,
+    "TRA00512_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00526_Expiwell_Final_Follow_Up.csv": 5,
+    "TRA00527_Expiwell_Final_Random.csv": 13,
+    "TRA00535_Expiwell_Final_User_Initiated.csv": 17,
+    "TRA00535_Expiwell_Final_Random.csv": 8,
+    "TRA00535_Expiwell_Final_Follow_Up.csv": 12,
+    "TRA00548_Expiwell_Final_User_Initiated.csv": 16,
+    "TRA00548_Expiwell_Final_Random.csv": 12,
+    "TRA00553_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00565_Expiwell_Final_User_Initiated.csv": 2,
+    "TRA00565_Expiwell_Final_Daily_Check_In.csv": 5,
+    "TRA00565_Expiwell_Final_Random.csv": 6,
+    "TRA00583_Expiwell_Final_User_Initiated.csv": 2,
+    "TRA00583_Expiwell_Final_Daily_Check_In.csv": 1,
+    "TRA00583_Expiwell_Final_Random.csv": 3,
+    "TRA00586_Expiwell_Final_User_Initiated.csv": 9,
+    "TRA00586_Expiwell_Final_Daily_Check_In.csv": 8,
+    "TRA00595_Expiwell_Final_User_Initiated.csv": 1,
+    "TRA00595_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00600_Expiwell_Final_Follow_Up.csv": 26,
+    "TRA00600_Expiwell_Final_Daily_Check_In.csv": 1,
+    "TRA00604_Expiwell_Final_Random.csv": 6,
+    "TRA00604_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00604_Expiwell_Final_User_Initiated.csv": 19,
+    "TRA00607_Expiwell_Final_User_Initiated.csv": 27,
+    "TRA00607_Expiwell_Final_Random.csv": 15,
+    "TRA00609_Expiwell_Final_Follow_Up.csv": 12,
+    "TRA00609_Expiwell_Final_User_Initiated.csv": 2,
+    "TRA00613_Expiwell_Final_Follow_Up.csv": 13,
+    "TRA00613_Expiwell_Final_User_Initiated.csv": 7,
+    "TRA00613_Expiwell_Final_Daily_Check_In.csv": 1,
+    "TRA00621_Expiwell_Final_Follow_Up.csv": 15,
+    "TRA00621_Expiwell_Final_Daily_Check_In.csv": 1,
+    "TRA00626_Expiwell_Final_Daily_Check_In.csv": 1,
+    "TRA00626_Expiwell_Final_User_Initiated.csv": 13,
+    "TRA00640_Expiwell_Final_Follow_Up.csv": 6,
+    "TRA00643_Qualtrics_Final_SessionSurvey.csv": 1,
+    "TRA00643_Expiwell_Final_Random.csv": 1,
+    "TRA00643_Expiwell_Final_Follow_Up.csv": 4,
+    "TRA00643_Expiwell_Final_User_Initiated.csv": 4,
+    "TRA00650_Expiwell_Final_Follow_Up.csv": 12,
+    "TRA00650_Expiwell_Final_User_Initiated.csv": 9,
+    "TRA00651_Expiwell_Final_Follow_Up.csv": 2,
+    "TRA00651_Expiwell_Final_Daily_Check_In.csv": 2,
+    "TRA00667_Expiwell_Final_Follow_Up.csv": 1,
+    "TRA00686_Expiwell_Final_Follow_Up.csv": 9,
+    "TRA00686_Expiwell_Final_User_Initiated.csv": 4,
+    "TRA00686_Expiwell_Final_Random.csv": 2,
+    "TRA00687_Expiwell_Final_Random.csv": 3,
+    "TRA00687_Expiwell_Final_User_Initiated.csv": 6,
+    "TRA00693_Expiwell_Final_Random.csv": 25,
+    "TRA00693_Expiwell_Final_User_Initiated.csv": 6,
+    "TRA00693_Expiwell_Final_Follow_Up.csv": 6,
+    "TRA00703_Expiwell_Final_User_Initiated.csv": 10,
+    "TRA00703_Expiwell_Final_Random.csv": 2,
+    "TRA00703_Expiwell_Final_Follow_Up.csv": 3,
+    "TRA00726_Expiwell_Final_Follow_Up.csv": 2,
+    "TRA00726_Expiwell_Final_Random.csv": 6,
+    "TRA00727_Expiwell_Final_User_Initiated.csv": 20,
+    "TRA00727_Expiwell_Final_Random.csv": 5,
+    "TRA00727_Expiwell_Final_Follow_Up.csv": 4,
+    "TRA00730_Expiwell_Final_User_Initiated.csv": 3,
+    "TRA00730_Expiwell_Final_Follow_Up.csv": 5,
+    "TRA00730_Expiwell_Final_Daily_Check_In.csv": 2,
+    "TRA00737_Expiwell_Final_User_Initiated.csv": 24,
+    "TRA00737_Expiwell_Final_Follow_Up.csv": 5,
+    "TRA00737_Expiwell_Final_Random.csv": 5,
+    "TRA00746_Expiwell_Final_Random.csv": 2
+  },
+  "time_unit": "milliseconds since Unix epoch",
+  "reference_unit": "breathalyzer-reported blood-equivalent g/dL",
+  "sensor_unit": "device-reported ug/L; gain fitted, not literal gas assumption",
+  "limitations": [
+    "Laboratory subset only; field observations retained in audit but not scored.",
+    "Most session records start above zero: initial state is unknown, not a sober start.",
+    "No guaranteed post-session sensor washout: tails are censored.",
+    "Anomaly labels are provided by study; original heuristic preprocessing is inherited, not refit.",
+    "Export lacks unique hardware serial ID; shipping date is only a partial device proxy."
+  ]
+}

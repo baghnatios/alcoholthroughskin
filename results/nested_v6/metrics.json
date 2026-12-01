@@ -1,0 +1,1442 @@
+{
+  "status": "adaptive internal development on the same public cohort; external confirmation still required",
+  "metrics": {
+    "all": {
+      "selected": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.008969455835357578,
+        "pooled_mae": 0.009713167440588038,
+        "pooled_rmse": 0.015838000093775634,
+        "bias": -0.0008116253632812762,
+        "fraction_within_0_01": 0.6740016299918501,
+        "fraction_within_0_02": 0.8568867155664222,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.00802247244850506,
+            0.009915766173249466
+          ],
+          "macro_rmse_95_ci": [
+            0.013029477855892792,
+            0.016349700504626804
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0038754216016644236,
+            0.00511038807458057
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "boost": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.009091017924735559,
+        "pooled_mae": 0.009737891972543067,
+        "pooled_rmse": 0.01577587924401341,
+        "bias": -0.000841579174043279,
+        "fraction_within_0_01": 0.6676446617766911,
+        "fraction_within_0_02": 0.8568867155664222,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.008174459871585398,
+            0.010017496541597748
+          ],
+          "macro_rmse_95_ci": [
+            0.013126909365376221,
+            0.016282002647533773
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0037105831003580595,
+            0.005029810209293264
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "trees": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.009220361119918056,
+        "pooled_mae": 0.009940623765071911,
+        "pooled_rmse": 0.016208481788688913,
+        "bias": -0.0007855934523552992,
+        "fraction_within_0_01": 0.6643846780766096,
+        "fraction_within_0_02": 0.8466177669111654,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.008264542681762473,
+            0.0102177146513544
+          ],
+          "macro_rmse_95_ci": [
+            0.013328662795198393,
+            0.016686906856538553
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0035940418788841704,
+            0.004869288144166401
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "blend": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.008969455835357578,
+        "pooled_mae": 0.009713167440588038,
+        "pooled_rmse": 0.015838000093775634,
+        "bias": -0.0008116253632812762,
+        "fraction_within_0_01": 0.6740016299918501,
+        "fraction_within_0_02": 0.8568867155664222,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.00802247244850506,
+            0.009915766173249466
+          ],
+          "macro_rmse_95_ci": [
+            0.013029477855892792,
+            0.016349700504626804
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0038754216016644236,
+            0.00511038807458057
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "shift": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.013444578227132081,
+        "pooled_mae": 0.014286446963216128,
+        "pooled_rmse": 0.019818616793604006,
+        "bias": -0.0008331499435607867,
+        "fraction_within_0_01": 0.5212713936430318,
+        "fraction_within_0_02": 0.8061939690301548,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.012533722499710895,
+            0.01445090283718508
+          ],
+          "macro_rmse_95_ci": [
+            0.017126360189423664,
+            0.020463269921679288
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "v5": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.00927227708403375,
+        "pooled_mae": 0.009984712936463238,
+        "pooled_rmse": 0.016239225266112815,
+        "bias": -0.0008486892216997168,
+        "fraction_within_0_01": 0.6647106764466177,
+        "fraction_within_0_02": 0.8459657701711492,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.008317595257545515,
+            0.010261587042901631
+          ],
+          "macro_rmse_95_ci": [
+            0.013361001230241944,
+            0.01670141324811466
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0035528806992313504,
+            0.004820022113054051
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "mean": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.019818651913046634,
+        "pooled_mae": 0.02033869699002125,
+        "pooled_rmse": 0.02502003716574485,
+        "bias": -0.0009671082323977181,
+        "fraction_within_0_01": 0.22298288508557457,
+        "fraction_within_0_02": 0.6045639771801141,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.01894809349287563,
+            0.02069662872521608
+          ],
+          "macro_rmse_95_ci": [
+            0.022945142838503685,
+            0.025596051747171333
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.007131694528837497,
+            -0.005593353007662634
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      },
+      "zero": {
+        "observations": 6135,
+        "groups": 95,
+        "macro_mae": 0.020154006756452188,
+        "pooled_mae": 0.021095240437599805,
+        "pooled_rmse": 0.03267757755400352,
+        "bias": -0.021095240437599805,
+        "fraction_within_0_01": 0.47269763651181745,
+        "fraction_within_0_02": 0.5952730236348818,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.018064179704576407,
+            0.022083572029028397
+          ],
+          "macro_rmse_95_ci": [
+            0.029324571814410047,
+            0.033541428331887994
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.008334932009636108,
+            -0.005091089940046212
+          ],
+          "clusters": 95,
+          "resamples": 2000
+        }
+      }
+    },
+    "lab": {
+      "selected": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.011572524961216635,
+        "pooled_mae": 0.0129565456053624,
+        "pooled_rmse": 0.0184258089729477,
+        "bias": -0.003769258102984666,
+        "fraction_within_0_01": 0.5499818247909851,
+        "fraction_within_0_02": 0.7909850963286078,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.010211865657603764,
+            0.0130536979273198
+          ],
+          "macro_rmse_95_ci": [
+            0.014462832930576985,
+            0.018490845788906942
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.003672512263328914,
+            0.005888403090247668
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "boost": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.011678723761047264,
+        "pooled_mae": 0.012988626238225793,
+        "pooled_rmse": 0.018261799060721173,
+        "bias": -0.0038200186364406126,
+        "fraction_within_0_01": 0.544892766266812,
+        "fraction_within_0_02": 0.7906215921483097,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.010409800579405751,
+            0.01308819826247414
+          ],
+          "macro_rmse_95_ci": [
+            0.014584391494231026,
+            0.01839362396964766
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0035126901616071753,
+            0.0058406819854354575
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "trees": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.011996829936987509,
+        "pooled_mae": 0.013390109625183227,
+        "pooled_rmse": 0.01896900752888942,
+        "bias": -0.003744918642875409,
+        "fraction_within_0_01": 0.5328971283169757,
+        "fraction_within_0_02": 0.7753544165757906,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.010587415772892982,
+            0.013520362694143258
+          ],
+          "macro_rmse_95_ci": [
+            0.014918867369290415,
+            0.01908435387775799
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0032682470642182086,
+            0.005468307598910013
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "blend": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.011572524961216635,
+        "pooled_mae": 0.0129565456053624,
+        "pooled_rmse": 0.0184258089729477,
+        "bias": -0.003769258102984666,
+        "fraction_within_0_01": 0.5499818247909851,
+        "fraction_within_0_02": 0.7909850963286078,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.010211865657603764,
+            0.0130536979273198
+          ],
+          "macro_rmse_95_ci": [
+            0.014462832930576985,
+            0.018490845788906942
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.003672512263328914,
+            0.005888403090247668
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "shift": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.01635746904972539,
+        "pooled_mae": 0.01779641335567105,
+        "pooled_rmse": 0.02373625291001737,
+        "bias": -0.0067076406222936055,
+        "fraction_within_0_01": 0.3954925481643039,
+        "fraction_within_0_02": 0.6550345328971283,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.014724473127917553,
+            0.01799365851047919
+          ],
+          "macro_rmse_95_ci": [
+            0.019863460020478285,
+            0.02385246709378744
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "v5": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.012042945667573447,
+        "pooled_mae": 0.013438758210242555,
+        "pooled_rmse": 0.019010555834933995,
+        "bias": -0.003911440800860525,
+        "fraction_within_0_01": 0.5365321701199564,
+        "fraction_within_0_02": 0.7728098873137041,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.010625169995898427,
+            0.013555172189540238
+          ],
+          "macro_rmse_95_ci": [
+            0.0149710318072645,
+            0.01911699378117536
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.003220745369645179,
+            0.005425134119896245
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "mean": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.019884229936638728,
+        "pooled_mae": 0.02141616966826862,
+        "pooled_rmse": 0.028187907769788387,
+        "bias": -0.016715634146998438,
+        "fraction_within_0_01": 0.3456924754634678,
+        "fraction_within_0_02": 0.5786986550345329,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.01824730394405276,
+            0.021633422104516027
+          ],
+          "macro_rmse_95_ci": [
+            0.024229127024411056,
+            0.028380966174569554
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.004994627840912766,
+            -0.0019763019905947574
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      },
+      "zero": {
+        "observations": 2751,
+        "groups": 84,
+        "macro_mae": 0.034738454079772,
+        "pooled_mae": 0.03681352235550709,
+        "pooled_rmse": 0.04322712706995365,
+        "bias": -0.03681352235550709,
+        "fraction_within_0_01": 0.10832424572882589,
+        "fraction_within_0_02": 0.28644129407488184,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.03266193276394913,
+            0.036953706610132135
+          ],
+          "macro_rmse_95_ci": [
+            0.038669792554599514,
+            0.04341720910243065
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.02013859243721671,
+            -0.016576360464866116
+          ],
+          "clusters": 84,
+          "resamples": 2000
+        }
+      }
+    },
+    "field": {
+      "selected": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.006788307920537193,
+        "pooled_mae": 0.00707648501408264,
+        "pooled_rmse": 0.013370117421272308,
+        "bias": 0.0015927622451478098,
+        "fraction_within_0_01": 0.774822695035461,
+        "fraction_within_0_02": 0.9104609929078015,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.005805819223424696,
+            0.007764204975020743
+          ],
+          "macro_rmse_95_ci": [
+            0.011108931025835581,
+            0.01526973543782529
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0039883239972391465,
+            0.0051763461781100945
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "boost": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.0068780608844617045,
+        "pooled_mae": 0.007095229453366593,
+        "pooled_rmse": 0.01341980705346257,
+        "bias": 0.0015797231194127092,
+        "fraction_within_0_01": 0.767434988179669,
+        "fraction_within_0_02": 0.9107565011820331,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.005903882668747296,
+            0.007837671217178797
+          ],
+          "macro_rmse_95_ci": [
+            0.01117416438719118,
+            0.015194944666552914
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0038417306597690838,
+            0.005156058688602065
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "trees": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.006849455893177471,
+        "pooled_mae": 0.007136387476311203,
+        "pooled_rmse": 0.013556227021472168,
+        "bias": 0.0016201700225622017,
+        "fraction_within_0_01": 0.7712765957446809,
+        "fraction_within_0_02": 0.9045508274231678,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.005846737895999683,
+            0.007829140293362938
+          ],
+          "macro_rmse_95_ci": [
+            0.011266902336338435,
+            0.015460652205405958
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.003909340303756868,
+            0.005127015327815303
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "blend": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.006788307920537193,
+        "pooled_mae": 0.00707648501408264,
+        "pooled_rmse": 0.013370117421272308,
+        "bias": 0.0015927622451478098,
+        "fraction_within_0_01": 0.774822695035461,
+        "fraction_within_0_02": 0.9104609929078015,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.005805819223424696,
+            0.007764204975020743
+          ],
+          "macro_rmse_95_ci": [
+            0.011108931025835581,
+            0.01526973543782529
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0039883239972391465,
+            0.0051763461781100945
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "shift": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.011366430476348723,
+        "pooled_mae": 0.011433043433179638,
+        "pooled_rmse": 0.015939364187204447,
+        "bias": 0.0039424776738133235,
+        "fraction_within_0_01": 0.6235224586288416,
+        "fraction_within_0_02": 0.9290780141843972,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.010432220383139798,
+            0.012389226034831008
+          ],
+          "macro_rmse_95_ci": [
+            0.013515128428422837,
+            0.019225637243028275
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "v5": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.006888341923438173,
+        "pooled_mae": 0.007176770103080589,
+        "pooled_rmse": 0.01357560270469719,
+        "bias": 0.0016411540390187758,
+        "fraction_within_0_01": 0.7689125295508275,
+        "fraction_within_0_02": 0.9054373522458629,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.005884410916315954,
+            0.007866229880425558
+          ],
+          "macro_rmse_95_ci": [
+            0.011275064911779417,
+            0.015493026907360236
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.003876884000247136,
+            0.005093665657106579
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "mean": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.019739833204592553,
+        "pooled_mae": 0.019462772835807735,
+        "pooled_rmse": 0.02211279921219408,
+        "bias": 0.011835549802787443,
+        "fraction_within_0_01": 0.12322695035460993,
+        "fraction_within_0_02": 0.6255910165484634,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.01891911328310988,
+            0.020681755802417344
+          ],
+          "macro_rmse_95_ci": [
+            0.020701259770870062,
+            0.024581691039487274
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.008933547363907184,
+            -0.007857648452833167
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      },
+      "zero": {
+        "observations": 3384,
+        "groups": 92,
+        "macro_mae": 0.007246598221757882,
+        "pooled_mae": 0.008317169055754968,
+        "pooled_rmse": 0.0204169358708928,
+        "bias": -0.008317169055754968,
+        "fraction_within_0_01": 0.7689125295508275,
+        "fraction_within_0_02": 0.8463356973995272,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.005454715519300809,
+            0.009058328322647786
+          ],
+          "macro_rmse_95_ci": [
+            0.016011539647649294,
+            0.023385706407311385
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0030129626334221803,
+            0.005261265240681475
+          ],
+          "clusters": 92,
+          "resamples": 2000
+        }
+      }
+    },
+    "field_positive": {
+      "selected": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.015272395875153128,
+        "pooled_mae": 0.01549678876556628,
+        "pooled_rmse": 0.02316337185468567,
+        "bias": -0.005471479991581136,
+        "fraction_within_0_01": 0.47005649717514125,
+        "fraction_within_0_02": 0.7401129943502824,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.012990436058365888,
+            0.0178599567680483
+          ],
+          "macro_rmse_95_ci": [
+            0.018902741510412616,
+            0.0284274958891986
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.0015866898456620266,
+            0.0018318957254430193
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "boost": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.015377411594259432,
+        "pooled_mae": 0.015658556062472025,
+        "pooled_rmse": 0.023142736554902402,
+        "bias": -0.005431244428036388,
+        "fraction_within_0_01": 0.4598870056497175,
+        "fraction_within_0_02": 0.7423728813559322,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.01314111803897857,
+            0.01791416244556112
+          ],
+          "macro_rmse_95_ci": [
+            0.018911636410782084,
+            0.028011270745872962
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.0017834170199970503,
+            0.001843343575963429
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "trees": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.015641150730473053,
+        "pooled_mae": 0.01578725743451861,
+        "pooled_rmse": 0.023445361331788026,
+        "bias": -0.0053052621852402865,
+        "fraction_within_0_01": 0.47796610169491527,
+        "fraction_within_0_02": 0.7265536723163842,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.013362045327643762,
+            0.0182480646543091
+          ],
+          "macro_rmse_95_ci": [
+            0.019200894992389538,
+            0.028912833375817563
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.0019841090486997373,
+            0.0015028381238452924
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "blend": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.015272395875153128,
+        "pooled_mae": 0.01549678876556628,
+        "pooled_rmse": 0.02316337185468567,
+        "bias": -0.005471479991581136,
+        "fraction_within_0_01": 0.47005649717514125,
+        "fraction_within_0_02": 0.7401129943502824,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.012990436058365888,
+            0.0178599567680483
+          ],
+          "macro_rmse_95_ci": [
+            0.018902741510412616,
+            0.0284274958891986
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.0015866898456620266,
+            0.0018318957254430193
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "shift": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.015246293693614441,
+        "pooled_mae": 0.01621537838874442,
+        "pooled_rmse": 0.02621243036769969,
+        "bias": -0.012426513735205426,
+        "fraction_within_0_01": 0.5525423728813559,
+        "fraction_within_0_02": 0.7457627118644068,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.012184839583412538,
+            0.018710260926853597
+          ],
+          "macro_rmse_95_ci": [
+            0.020715554993633863,
+            0.03294222057840489
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "v5": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.01562511899034715,
+        "pooled_mae": 0.015806903098756524,
+        "pooled_rmse": 0.023474210953969246,
+        "bias": -0.005359791546198476,
+        "fraction_within_0_01": 0.4689265536723164,
+        "fraction_within_0_02": 0.7265536723163842,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.013327980096701018,
+            0.01822727259702169
+          ],
+          "macro_rmse_95_ci": [
+            0.01916947761255513,
+            0.02906517627158521
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.0019672525433756852,
+            0.0015336720394501795
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "mean": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.016837080188249427,
+        "pooled_mae": 0.01749509927394223,
+        "pooled_rmse": 0.026859352259454627,
+        "bias": -0.011669333204860789,
+        "fraction_within_0_01": 0.4711864406779661,
+        "fraction_within_0_02": 0.7322033898305085,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.013865356672653262,
+            0.020251843113358467
+          ],
+          "macro_rmse_95_ci": [
+            0.021215693443978056,
+            0.033332593229880046
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.0026578639453538415,
+            -0.0005415667343894068
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      },
+      "zero": {
+        "observations": 885,
+        "groups": 73,
+        "macro_mae": 0.028677639019567408,
+        "pooled_mae": 0.03180259896573425,
+        "pooled_rmse": 0.03992400547827853,
+        "bias": -0.03180259896573425,
+        "fraction_within_0_01": 0.11638418079096045,
+        "fraction_within_0_02": 0.4124293785310734,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.024779946874214517,
+            0.03306728863458705
+          ],
+          "macro_rmse_95_ci": [
+            0.03246534550015696,
+            0.04493193217745912
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.014826028589941857,
+            -0.012088666495211897
+          ],
+          "clusters": 73,
+          "resamples": 2000
+        }
+      }
+    },
+    "field_zero": {
+      "selected": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.004318151416471034,
+        "pooled_mae": 0.0040945046939293685,
+        "pooled_rmse": 0.007214888504259494,
+        "bias": 0.0040945046939293685,
+        "fraction_within_0_01": 0.8827531012404962,
+        "fraction_within_0_02": 0.9707883153261304,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.003719535378023718,
+            0.004960826277013542
+          ],
+          "macro_rmse_95_ci": [
+            0.0063408116700641864,
+            0.00898774905599573
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.004955895010385439,
+            0.005885155851742022
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "boost": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.004314063951325041,
+        "pooled_mae": 0.004062598781474515,
+        "pooled_rmse": 0.007361767526373658,
+        "bias": 0.004062598781474515,
+        "fraction_within_0_01": 0.8763505402160864,
+        "fraction_within_0_02": 0.9703881552621049,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.0037091290567338813,
+            0.004987031119321561
+          ],
+          "macro_rmse_95_ci": [
+            0.006515592126884681,
+            0.009201880595399
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.004929883531384571,
+            0.005931630198331713
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "trees": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.004278362499296957,
+        "pooled_mae": 0.004072754057738354,
+        "pooled_rmse": 0.007361115086559325,
+        "bias": 0.004072754057738354,
+        "fraction_within_0_01": 0.8751500600240096,
+        "fraction_within_0_02": 0.9675870348139256,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.003668550797511576,
+            0.004950749859597799
+          ],
+          "macro_rmse_95_ci": [
+            0.006461921680274232,
+            0.009025190548784175
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.004996805107307736,
+            0.005921972192834673
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "blend": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.004318151416471034,
+        "pooled_mae": 0.0040945046939293685,
+        "pooled_rmse": 0.007214888504259494,
+        "bias": 0.0040945046939293685,
+        "fraction_within_0_01": 0.8827531012404962,
+        "fraction_within_0_02": 0.9707883153261304,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.003719535378023718,
+            0.004960826277013542
+          ],
+          "macro_rmse_95_ci": [
+            0.0063408116700641864,
+            0.00898774905599573
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.004955895010385439,
+            0.005885155851742022
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "shift": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.00976074245948024,
+        "pooled_mae": 0.009739419409300155,
+        "pooled_rmse": 0.010035437976722626,
+        "bias": 0.009739419409300155,
+        "fraction_within_0_01": 0.6486594637855142,
+        "fraction_within_0_02": 0.9939975990396158,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.009449011811652763,
+            0.010072905105540599
+          ],
+          "macro_rmse_95_ci": [
+            0.009762639712122727,
+            0.010471117822622496
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "v5": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.004322494693546472,
+        "pooled_mae": 0.0041204805067727845,
+        "pooled_rmse": 0.007376890547580146,
+        "bias": 0.0041204805067727845,
+        "fraction_within_0_01": 0.8751500600240096,
+        "fraction_within_0_02": 0.9687875150060024,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.00371297210985846,
+            0.004990324856828456
+          ],
+          "macro_rmse_95_ci": [
+            0.00646472133207817,
+            0.00903842245593815
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.004959736842819265,
+            0.005882731445659708
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "mean": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.020147356727509676,
+        "pooled_mae": 0.020159608010778114,
+        "pooled_rmse": 0.020165714597369846,
+        "bias": 0.020159608010778114,
+        "fraction_within_0_01": 0.0,
+        "fraction_within_0_02": 0.5878351340536214,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.020052767520763713,
+            0.02025281266742376
+          ],
+          "macro_rmse_95_ci": [
+            0.020057731142180693,
+            0.020260117365158616
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.010703714659436436,
+            -0.010059871559909998
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      },
+      "zero": {
+        "observations": 2499,
+        "groups": 91,
+        "macro_mae": 0.0,
+        "pooled_mae": 0.0,
+        "pooled_rmse": 0.0,
+        "bias": 0.0,
+        "fraction_within_0_01": 1.0,
+        "fraction_within_0_02": 1.0,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "macro_rmse_95_ci": [
+            0.0,
+            0.0
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.009449011811652763,
+            0.010072905105540599
+          ],
+          "clusters": 91,
+          "resamples": 2000
+        }
+      }
+    },
+    "high_above_0_06": {
+      "selected": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.028221384443402244,
+        "pooled_mae": 0.031060929363393528,
+        "pooled_rmse": 0.03774659453989683,
+        "bias": -0.03087633168318482,
+        "fraction_within_0_01": 0.11270125223613596,
+        "fraction_within_0_02": 0.3685152057245081,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.02451715893700715,
+            0.032435098237545534
+          ],
+          "macro_rmse_95_ci": [
+            0.030476795284610794,
+            0.03990463390974523
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.009192611265299836,
+            0.01404012716230734
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "boost": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.027604698463174163,
+        "pooled_mae": 0.03030943223355544,
+        "pooled_rmse": 0.03703514542208552,
+        "bias": -0.02991373008306599,
+        "fraction_within_0_01": 0.1252236135957066,
+        "fraction_within_0_02": 0.3810375670840787,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.024059143846627364,
+            0.03158142794871934
+          ],
+          "macro_rmse_95_ci": [
+            0.029840805973322386,
+            0.0390578150003887
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.009602928420441638,
+            0.014843241550904131
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "trees": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.029069667526880665,
+        "pooled_mae": 0.031903959691237965,
+        "pooled_rmse": 0.03853611679380698,
+        "bias": -0.031753500272317124,
+        "fraction_within_0_01": 0.1037567084078712,
+        "fraction_within_0_02": 0.33273703041144903,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.02527852320054739,
+            0.03333563394737422
+          ],
+          "macro_rmse_95_ci": [
+            0.03128429276011128,
+            0.040832001283608955
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.008328576117597282,
+            0.013260797888682297
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "blend": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.028221384443402244,
+        "pooled_mae": 0.031060929363393528,
+        "pooled_rmse": 0.03774659453989683,
+        "bias": -0.03087633168318482,
+        "fraction_within_0_01": 0.11270125223613596,
+        "fraction_within_0_02": 0.3685152057245081,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.02451715893700715,
+            0.032435098237545534
+          ],
+          "macro_rmse_95_ci": [
+            0.030476795284610794,
+            0.03990463390974523
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.009192611265299836,
+            0.01404012716230734
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "shift": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.03976044377060013,
+        "pooled_mae": 0.0409973177189802,
+        "pooled_rmse": 0.04712097274135539,
+        "bias": -0.03906765819512103,
+        "fraction_within_0_01": 0.07871198568872988,
+        "fraction_within_0_02": 0.1735241502683363,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.03542129177084135,
+            0.04437646470271518
+          ],
+          "macro_rmse_95_ci": [
+            0.04180265878199511,
+            0.051252438125040954
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.0,
+            0.0
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "v5": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.02943024707748501,
+        "pooled_mae": 0.03225493590484198,
+        "pooled_rmse": 0.038745195207380304,
+        "bias": -0.03216060832310718,
+        "fraction_within_0_01": 0.09838998211091235,
+        "fraction_within_0_02": 0.32021466905187834,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.025683427441717394,
+            0.03368568107718712
+          ],
+          "macro_rmse_95_ci": [
+            0.03149986547646384,
+            0.04107697709612589
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            0.007979840403561467,
+            0.012857688307396437
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "mean": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.05466634724340095,
+        "pooled_mae": 0.05613737435704557,
+        "pooled_rmse": 0.05804539911690938,
+        "bias": -0.05613737435704557,
+        "fraction_within_0_01": 0.0,
+        "fraction_within_0_02": 0.0,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.052150372248213506,
+            0.057663542090558184
+          ],
+          "macro_rmse_95_ci": [
+            0.0535610076582704,
+            0.06082540123494362
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.018203618652522603,
+            -0.011461022631459957
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      },
+      "zero": {
+        "observations": 559,
+        "groups": 65,
+        "macro_mae": 0.07477627352606189,
+        "pooled_mae": 0.07615026840300533,
+        "pooled_rmse": 0.07757002614182773,
+        "bias": -0.07615026840300533,
+        "fraction_within_0_01": 0.0,
+        "fraction_within_0_02": 0.0,
+        "bootstrap": {
+          "macro_mae_95_ci": [
+            0.07223689563088137,
+            0.077796766347689
+          ],
+          "macro_rmse_95_ci": [
+            0.0732230509019281,
+            0.08012862116471393
+          ],
+          "baseline_minus_model_macro_mae_95_ci": [
+            -0.03830425560917911,
+            -0.031607312904059465
+          ],
+          "clusters": 65,
+          "resamples": 2000
+        }
+      }
+    }
+  },
+  "selected_families": [
+    {
+      "kind": "blend",
+      "boost": {
+        "kind": "boost",
+        "family": "sensor",
+        "leaves": 7,
+        "high_weight": 1.0
+      },
+      "trees": {
+        "kind": "trees",
+        "family": "hybrid",
+        "leaf": 5,
+        "weighting": "uniform"
+      }
+    },
+    {
+      "kind": "blend",
+      "boost": {
+        "kind": "boost",
+        "family": "sensor",
+        "leaves": 15,
+        "high_weight": 1.0
+      },
+      "trees": {
+        "kind": "trees",
+        "family": "hybrid",
+        "leaf": 5,
+        "weighting": "uniform"
+      }
+    },
+    {
+      "kind": "blend",
+      "boost": {
+        "kind": "boost",
+        "family": "sensor",
+        "leaves": 7,
+        "high_weight": 1.0
+      },
+      "trees": {
+        "kind": "trees",
+        "family": "hybrid",
+        "leaf": 5,
+        "weighting": "uniform"
+      }
+    },
+    {
+      "kind": "blend",
+      "boost": {
+        "kind": "boost",
+        "family": "sensor",
+        "leaves": 7,
+        "high_weight": 1.0
+      },
+      "trees": {
+        "kind": "trees",
+        "family": "hybrid",
+        "leaf": 5,
+        "weighting": "uniform"
+      }
+    },
+    {
+      "kind": "blend",
+      "boost": {
+        "kind": "boost",
+        "family": "sensor",
+        "leaves": 15,
+        "high_weight": 1.0
+      },
+      "trees": {
+        "kind": "trees",
+        "family": "hybrid",
+        "leaf": 5,
+        "weighting": "uniform"
+      }
+    }
+  ],
+  "pass_overall_baseline_gate": true,
+  "pass_positive_field_baseline_gate": false,
+  "comparison_with_v5": {
+    "all": {
+      "macro_mae_95_ci": [
+        0.00802247244850506,
+        0.009915766173249466
+      ],
+      "macro_rmse_95_ci": [
+        0.013029477855892792,
+        0.016349700504626804
+      ],
+      "baseline_minus_model_macro_mae_95_ci": [
+        0.0001973801964463603,
+        0.0004152913932094687
+      ],
+      "clusters": 95,
+      "resamples": 2000
+    },
+    "lab": {
+      "macro_mae_95_ci": [
+        0.010211865657603764,
+        0.0130536979273198
+      ],
+      "macro_rmse_95_ci": [
+        0.014462832930576985,
+        0.018490845788906942
+      ],
+      "baseline_minus_model_macro_mae_95_ci": [
+        0.00029439656230788845,
+        0.0006566882558487951
+      ],
+      "clusters": 84,
+      "resamples": 2000
+    },
+    "field": {
+      "macro_mae_95_ci": [
+        0.005805819223424696,
+        0.007764204975020743
+      ],
+      "macro_rmse_95_ci": [
+        0.011108931025835581,
+        0.01526973543782529
+      ],
+      "baseline_minus_model_macro_mae_95_ci": [
+        -7.215807886480348e-06,
+        0.00022445252644505976
+      ],
+      "clusters": 92,
+      "resamples": 2000
+    },
+    "field_positive": {
+      "macro_mae_95_ci": [
+        0.012990436058365888,
+        0.0178599567680483
+      ],
+      "macro_rmse_95_ci": [
+        0.018902741510412616,
+        0.0284274958891986
+      ],
+      "baseline_minus_model_macro_mae_95_ci": [
+        5.790851825706175e-05,
+        0.0006377030196700298
+      ],
+      "clusters": 73,
+      "resamples": 2000
+    },
+    "field_zero": {
+      "macro_mae_95_ci": [
+        0.003719535378023718,
+        0.004960826277013542
+      ],
+      "macro_rmse_95_ci": [
+        0.0063408116700641864,
+        0.00898774905599573
+      ],
+      "baseline_minus_model_macro_mae_95_ci": [
+        -0.00011247989985065268,
+        0.00011521329227473276
+      ],
+      "clusters": 91,
+      "resamples": 2000
+    },
+    "high_above_0_06": {
+      "macro_mae_95_ci": [
+        0.02451715893700715,
+        0.032435098237545534
+      ],
+      "macro_rmse_95_ci": [
+        0.030476795284610794,
+        0.03990463390974523
+      ],
+      "baseline_minus_model_macro_mae_95_ci": [
+        0.0007375536094860008,
+        0.001671256650055236
+      ],
+      "clusters": 65,
+      "resamples": 2000
+    }
+  }
+}

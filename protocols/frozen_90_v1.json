@@ -1,0 +1,25 @@
+{
+  "rule": "decide_at_90",
+  "margin_ug_L": 3,
+  "cohort_exclusions": [
+    "all Fairbairn S4 participants",
+    "previously analysed BACtrack manufacturer testers",
+    "Brobbin participants previously used for constraints"
+  ],
+  "primary": "Per-person mean paired late MAE difference against measured baseline + shared; report gain-selected cases separately. Same sensor units, measured pre-rise zero, at least 10/16 baseline minutes and 20 later minutes through last eligible breath. No requirement of observed washout. Distinct identifiable participants, no qualifying on late amplitude.",
+  "files": {
+    "resolution/phase_study/calibration_choice.py": "c7086cbf06b4f40c2d6ae2302619eb4452bb7d3b5a339249d236f9ee434b2c19",
+    "resolution/phase_study/mechanisms.py": "854c850752dc053207252b6fa74103644d8058cca648f85c6d884ac1d24d990b",
+    "resolution/phase_study/external_skyn.py": "b178c7765c5a282ec0440f3cab3f8fb8f8edee4d5e946206645d18a626f65e8a"
+  },
+  "impulses": {
+    "1.0": "44a7693b3476c22d0c840f828cbf8a07039d2cad556a9dd1dd318d22708f2465",
+    "0.8": "4523c1e9e00c1084ff249effa93591dba5a390c2609854417a58a9503c052040",
+    "1.25": "c09344e3d62b2b9a0a6934cb7e0ff7d5b53649f9ae27d84ffb8e0bab8989c791",
+    "0.6666666666666666": "d50212ba2eb3a3ecc8d3e573d8cc8f364206a83d51fbae65a0c27001fea4cd34",
+    "1.5": "63d4cf51a0fbf3906117075b01c7aea9c1e3883acf1dd3eaeb5dc05fcf12e68c",
+    "0.5": "0d9af032ac570e6bdb9a1e94956f11d13b11db021af6279b71736534b236c971",
+    "2.0": "081422f20b6376b71de34318ea9014ed5f76c298b917f60044bb36ef2e203f61",
+    "3.0": "28df3c6e10dcf15aa3ee3d856b5e05acfc0d62d1df2e5de515432ba89e3c4f3a"
+  }
+}

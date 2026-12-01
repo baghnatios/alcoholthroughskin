@@ -1,0 +1,22 @@
+{
+  "seed": 926031,
+  "calibration_wearers": 32,
+  "challenge_wearers": 64,
+  "population_sd_log_diffusivity": 0.44,
+  "population_sd_log_thickness": 0.19,
+  "baseline": {"noise":0.025,"site_sd":0.12,"gain_sd":0.07,"drift":0.0,"ambient":0.0,"gap":false,"prehistory":false,"sample_min":6,"membrane":0.6},
+  "scenarios": {
+    "nominal": {}, "quiet":{"noise":0.008}, "loud":{"noise":0.07},
+    "matched_sites":{"site_sd":0.0,"gain_sd":0.0}, "different_sites":{"site_sd":0.42},
+    "gain_drift":{"gain_sd":0.17,"drift":0.32}, "valley_gap":{"gap":true},
+    "external_washout":{"ambient":0.06}, "late_attachment":{"prehistory":true},
+    "slow_sampling":{"sample_min":18},"thin_membrane":{"membrane":0.15},
+    "thick_membrane":{"membrane":1.8},
+    "joint":{"site_sd":0.35,"gain_sd":0.17,"noise":0.045,"gap":true,"drift":0.25,"prehistory":true}
+  },
+  "spacings_min":[0,40,65,90,125,160],
+  "within_wearer_repeats":3,
+  "prominence":0.004,
+  "tolerance":20,
+  "interpretation":"Noise, external potential, drift, contact and fabrication limits are hypothetical stress scenarios. Calibration uses nominal controls only. All component scores include unseen absorption shapes in challenge."
+}

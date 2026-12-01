@@ -1,0 +1,19 @@
+{
+  "seed": 731918,
+  "separations_min": [0, 20, 30, 40, 45, 50, 55, 60, 65, 70, 75, 80, 90, 100, 120, 140],
+  "pulse_width_min": 28,
+  "pulse_amplitude_g_dl": 0.055,
+  "cadences_min": [4, 12],
+  "noise_fraction": [0.0125, 0.04],
+  "diffusivity_factors": [0.65, 1.0, 1.55],
+  "n_calibration": 120,
+  "n_challenge": 160,
+  "target_false_split": 0.05,
+  "min_prominence": 0.004,
+  "target_recovery": 0.8,
+  "timing_tolerance_min": 20,
+  "height_tolerance_g_dl": 0.01,
+  "human_lags_min": [15, 35, 60, 90],
+  "human_chamber_factors": [0.5, 1, 2],
+  "human_penalties": [0.1, 1, 10]
+}

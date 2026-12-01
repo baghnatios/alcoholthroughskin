@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "seed": 3071201,
+  "minute_step": 2,
+  "duration_min": 660,
+  "observation_interval_min": 6,
+  "separations_min": [0, 30, 45, 60, 75, 90, 125, 160],
+  "wearers_per_split": {"calibration": 64, "challenge": 96},
+  "episodes_per_spacing": 3,
+  "area_cm2": 1.0,
+  "noise_fraction_of_nominal_flux_at_0.08": 0.025,
+  "noise_temporal_ar1": 0.55,
+  "shared_noise_variance_fraction": 0.35,
+  "false_split_target": 0.05,
+  "truth_prominence_g_dl": 0.004,
+  "timing_tolerance_min": 20,
+  "membrane_resistance_ratios": {"bare":[0], "membrane":[0.6], "identical":[0,0], "complementary":[0,0.6]},
+  "interpretation": "Dimensionless design and noise scenarios, not measured device specifications. Known electronic gains in the nominal inverse. Independent calibration and challenge wearers."
+}

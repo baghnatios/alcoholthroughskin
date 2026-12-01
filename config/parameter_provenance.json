@@ -1,0 +1,28 @@
+{
+  "model_concentration_convention": "u=c/K in mol/m3 blood-equivalent potential; real-data inverse uses g/dL-equivalent source and fitted output gain",
+  "primary_source": "https://doi.org/10.14814/phy2.70070",
+  "parameters": [
+    {"symbol":"L_e","value_si":0.0002,"unit":"m","original":"0.02 cm","source":"Table 1","status":"published model input, fixed"},
+    {"symbol":"L_s","value_si":0.000015,"unit":"m","original":"0.0015 cm","source":"Table 1","status":"published model input, varied in sensitivity"},
+    {"symbol":"D_e","value_si":5e-10,"unit":"m2/s","original":"5e-6 cm2/s","source":"Table 1","status":"published model input, fixed"},
+    {"symbol":"D_s","value_si":5e-14,"unit":"m2/s","original":"5e-10 cm2/s","source":"Table 1","status":"starting value; effective factor selected by validation in empirical model"},
+    {"symbol":"K_e","expression":"232/232","unit":"dimensionless","source":"Table 1 blood and epidermis solubilities","status":"derived compatible-phase ratio"},
+    {"symbol":"K_s","expression":"211/232","unit":"dimensionless","source":"Table 1 stratum corneum and blood solubilities","status":"derived compatible-phase ratio"},
+    {"symbol":"K_g","expression":"0.132/232","unit":"dimensionless","source":"Section 2.2 gas solubility and Table 1 blood solubility","status":"derived compatible-phase ratio"},
+    {"symbol":"area","value_si":0.0001,"unit":"m2","original":"1 cm2","source":"Section 2.1","status":"generic published chamber geometry, not measured Skyn area"},
+    {"symbol":"V_g","value_si":5e-7,"unit":"m3","original":"1 cm2 x 0.5 cm","source":"Table 1 / geometry","status":"generic published chamber volume, not measured Skyn volume"},
+    {"symbol":"Q_g","value_si":5e-11,"unit":"m3/s","original":"5e-5 mL/s","source":"Table 1","status":"generic ventilation, not an asserted Skyn pump"},
+    {"symbol":"capillary_area","value_si":7.5e-6,"unit":"m2","original":"0.075 cm2","source":"Table 1","status":"optional capillary model"},
+    {"symbol":"capillary_depth","value_si":7e-6,"unit":"m","original":"0.0007 cm","source":"Section 2.1","status":"optional capillary model"},
+    {"symbol":"blood_flow","value_si":4e-10,"unit":"m3/s","original":"4e-4 mL/s","source":"Table 1","status":"optional capillary model"},
+    {"symbol":"H","expression":"infinity baseline; finite in pilot comparison","unit":"m/s of reference-potential conductance","source":"our explicit Robin boundary extension; see Lansdorp 2023","status":"assumed limit or fitted effective resistance, not a published device constant"}
+  ],
+  "equation_ledger": [
+    {"equation":"K du/dt = d/dx(D K du/dx); J=-D K du/dx","basis":"Fick diffusion; conservative reformulation of Anderson 2006/2024; no claim of verbatim transcription"},
+    {"equation":"u_left=u_right; J_left=J_right","basis":"equilibrium partitioning and no interface accumulation"},
+    {"equation":"Vg Kg dug/dt=A J-Qg Kg ug","basis":"well-mixed chamber balance, zero ambient input"},
+    {"equation":"M qdot=S q+f b","basis":"our conservative finite-volume assembly; shared edge flux cancels exactly"},
+    {"equation":"one tissue cell per layer + capillary + chamber","basis":"equivalent balances to Anderson 2024 equations 1-4"},
+    {"equation":"nonnegative regularized least squares","basis":"Dumett et al. 2008 conceptual method; our discretization, ridge term and evaluation protocol"}
+  ]
+}

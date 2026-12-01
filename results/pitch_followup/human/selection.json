@@ -1,0 +1,170 @@
+{
+  "candidates": {
+    "shift_15": {
+      "slope": 0.00020352198255233313,
+      "intercept": 0.02601962466656886,
+      "validation_mae": 0.019256147098552705
+    },
+    "shift_35": {
+      "slope": 0.00025055249557158,
+      "intercept": 0.02464353097413384,
+      "validation_mae": 0.019123520178290783
+    },
+    "shift_60": {
+      "slope": 0.00029813420214263935,
+      "intercept": 0.024304838410958665,
+      "validation_mae": 0.01781944714470601
+    },
+    "shift_90": {
+      "slope": 0.0003302571462702839,
+      "intercept": 0.025638708687966718,
+      "validation_mae": 0.016879027203433237
+    },
+    "inverse_0.5_0.1": {
+      "slope": 0.00023736997868955336,
+      "intercept": 0.027252233279046197,
+      "validation_mae": 0.017217604563965053
+    },
+    "inverse_0.5_1": {
+      "slope": 0.00025838924593488794,
+      "intercept": 0.026345000032852693,
+      "validation_mae": 0.01693014423741741
+    },
+    "inverse_0.5_10": {
+      "slope": 0.00027539609929468805,
+      "intercept": 0.02558432937167159,
+      "validation_mae": 0.016622332309215896
+    },
+    "inverse_1_0.1": {
+      "slope": 0.0002565047444090734,
+      "intercept": 0.024677986825634338,
+      "validation_mae": 0.01902801535464073
+    },
+    "inverse_1_1": {
+      "slope": 0.000266714851701461,
+      "intercept": 0.024079778942501677,
+      "validation_mae": 0.01867864703359026
+    },
+    "inverse_1_10": {
+      "slope": 0.00027098595337212474,
+      "intercept": 0.023902645579428637,
+      "validation_mae": 0.018315263377004194
+    },
+    "inverse_2_0.1": {
+      "slope": 0.00023285398192836649,
+      "intercept": 0.02482320246072487,
+      "validation_mae": 0.019421729204803898
+    },
+    "inverse_2_1": {
+      "slope": 0.0002385538119647661,
+      "intercept": 0.024501231941771798,
+      "validation_mae": 0.019314724651806888
+    },
+    "inverse_2_10": {
+      "slope": 0.00023845364185425983,
+      "intercept": 0.024544493296826377,
+      "validation_mae": 0.019101014165037827
+    }
+  },
+  "selected": {
+    "inverse": "inverse_0.5_10",
+    "shift": "shift_90"
+  },
+  "role_by_group": {
+    "001": "test",
+    "002": "test",
+    "003": "train",
+    "004": "train",
+    "005": "train",
+    "006": "train",
+    "007": "test",
+    "008": "test",
+    "009": "train",
+    "010": "validation",
+    "011": "validation",
+    "012": "train",
+    "013": "train",
+    "014": "train",
+    "015": "train",
+    "016": "train",
+    "017": "train",
+    "018": "validation",
+    "019": "test",
+    "020": "validation",
+    "021": "train",
+    "022": "validation",
+    "023": "train",
+    "024": "train",
+    "025": "test",
+    "026": "test",
+    "027": "validation",
+    "028": "train",
+    "029": "train",
+    "030": "test",
+    "031": "train",
+    "032": "validation",
+    "033": "test",
+    "034": "train",
+    "035": "train",
+    "036": "train",
+    "037": "train",
+    "038": "train",
+    "039": "train",
+    "040": "train",
+    "041": "train",
+    "042": "test",
+    "043": "train",
+    "044": "train",
+    "045": "train",
+    "046": "train",
+    "047": "train",
+    "048": "train",
+    "049": "train",
+    "050": "test",
+    "051": "train",
+    "052": "train",
+    "053": "train",
+    "054": "train",
+    "055": "validation",
+    "056": "train",
+    "057": "validation",
+    "058": "validation",
+    "059": "validation",
+    "060": "test",
+    "061": "test",
+    "062": "validation",
+    "063": "validation",
+    "064": "train",
+    "065": "train",
+    "066": "test",
+    "067": "train",
+    "068": "test",
+    "069": "train",
+    "070": "train",
+    "071": "validation",
+    "072": "train",
+    "073": "test",
+    "074": "train",
+    "075": "validation",
+    "076": "validation",
+    "077": "train",
+    "078": "train",
+    "079": "train",
+    "080": "test",
+    "081": "validation",
+    "082": "train",
+    "083": "train",
+    "084": "validation",
+    "085": "validation",
+    "086": "train",
+    "087": "train",
+    "088": "train",
+    "089": "train",
+    "090": "train",
+    "091": "test",
+    "092": "train",
+    "093": "test",
+    "094": "train",
+    "095": "train"
+  }
+}

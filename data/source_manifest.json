@@ -1,0 +1,57 @@
+{
+  "publication": "https://doi.org/10.1016/j.drugalcdep.2024.112519",
+  "access_date": "2026-11-23",
+  "repository": "https://osf.io/bdthf/?view_only=3554401322674c3ab33cecff2b7c27c9",
+  "files": [
+    {
+      "name": "Dataset S3 Drinking Risk Category.csv",
+      "size_bytes": 2312592,
+      "download_url": "https://osf.io/download/8z94e/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Dataset S1 Drinking vs Sobriety and Moderators.csv",
+      "size_bytes": 4681690,
+      "download_url": "https://osf.io/download/5nk37/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Dataset S2 Field Drinking vs Sobriety.csv",
+      "size_bytes": 1127397,
+      "download_url": "https://osf.io/download/9f7ts/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "README.md",
+      "size_bytes": 2684,
+      "download_url": "https://osf.io/download/xk3mz/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Dataset S4 TAC-BAC Merged.csv",
+      "size_bytes": 709373216,
+      "download_url": "https://osf.io/download/ev2f7/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Software S1",
+      "size_bytes": null,
+      "download_url": null
+    },
+    {
+      "name": "Code S1 AUROC Analyses.R",
+      "size_bytes": 7120,
+      "download_url": "https://osf.io/download/msnjq/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Code S2 Funcs Clustered ROC.R",
+      "size_bytes": 8242,
+      "download_url": "https://osf.io/download/6q5u4/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Dataset S5 Transdermal Data Features List.csv",
+      "size_bytes": 2468,
+      "download_url": "https://osf.io/download/mxqdf/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    },
+    {
+      "name": "Code S3 Clustered Weighted Bootstrapping.R",
+      "size_bytes": 2858,
+      "download_url": "https://osf.io/download/jhxpk/?view_only=3554401322674c3ab33cecff2b7c27c9"
+    }
+  ]
+}

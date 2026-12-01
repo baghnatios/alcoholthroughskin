@@ -1,0 +1,18 @@
+{
+  "protocol": {
+    "seed": 91760531,
+    "wearers": {
+      "train": 480,
+      "calibration": 160,
+      "confirmation": 200
+    },
+    "episodes_per_wearer": 24,
+    "primary": "paired complementary minus identical probability of two correctly timed peaks at calibration-defined 5% false split; 20 min tolerance for both",
+    "method": "Fixed ExtraTrees trained on simulated waveforms only. Evidence is conditional on the specified simulator, wearer distribution, physical noise floor and retrospective full episode."
+  },
+  "paired_difference": -0.046657046657046654,
+  "cluster_interval": [
+    -0.05830924694379254,
+    -0.035609403035178906
+  ]
+}

@@ -1,0 +1,9 @@
+context,method,n_true,mean,size
+field,dense_in_window,1,0.4082064888692982,92
+field,dense_in_window,2,0.1719983633689318,92
+field,measured_schedule,1,0.22137369903306603,92
+field,measured_schedule,2,0.04214434860471854,92
+lab,dense_in_window,1,0.8292433659515343,84
+lab,dense_in_window,2,0.4678273873652025,84
+lab,measured_schedule,1,0.8207862760217408,84
+lab,measured_schedule,2,0.46028186915791963,84
