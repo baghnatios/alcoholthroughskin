@@ -59,7 +59,7 @@ Expected with SciPy: 67 passed, 4 native-only tests skipped.
 uv run --no-project --python .venv python scripts/reproduce.py report --out output/report-run
 ```
 
-From the clone, open **output → report-run → figures → Figure book.pdf**. This command runs the solvers and plots the newly computed results.
+When the command finishes and the terminal prompt returns, open the `alcoholthroughskin` folder you entered in Step 1 in Finder, File Explorer, or the VS Code Explorer. Open the `output` folder next to `README.md` and `scripts/`. Inside `output`, open `report-run`, then `figures`, then **Figure book.pdf**.
 
 ## 5. Run the full study with SciPy and generate all 26 figures
 
@@ -67,7 +67,7 @@ From the clone, open **output → report-run → figures → Figure book.pdf**. 
 uv run --no-project --python .venv python scripts/reproduce.py full --out output/full-run
 ```
 
-From the clone, open **output → full-run → figures → Figure book.pdf**. The first full run downloads and verifies the 709 MB public dataset. Use a new `--out` path when repeating either run.
+When the command finishes, open the `output` folder next to `README.md` in `alcoholthroughskin`. Inside `output`, open `full-run`, then `figures`, then **Figure book.pdf**. The first full run downloads and verifies the 709 MB public dataset. Use a new `--out` path when repeating either run.
 
 ## 6. Run the optimized C++ version (optional)
 
@@ -94,6 +94,6 @@ BME307_BACKEND=cpp uv run --no-project --python .venv python scripts/reproduce.p
 uv run --no-project --python .venv python scripts/benchmark.py --threads 8 --batches 1 16 64 320 1024
 ```
 
-The optimized figure book is at **output → report-cpp → figures → Figure book.pdf**. For the full C++ run, replace `report --out output/report-cpp` with `full --out output/full-cpp`.
+When the commands finish, open the `output` folder next to `README.md` in `alcoholthroughskin`. Inside `output`, open `report-cpp`, then `figures`, then **Figure book.pdf**. For the full C++ run, replace `report --out output/report-cpp` with `full --out output/full-cpp` and open `full-cpp` instead.
 
 [Experiment and figure sources](docs/reproduction.md) · [Solver details](docs/solver.md)
