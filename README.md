@@ -25,22 +25,21 @@ cd alcoholthroughskin
 
 ## 2. Install
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/) if needed. These commands install Python 3.12 and the pinned dependencies into `.venv`.
-
-```sh
-uv venv --managed-python --python 3.12 .venv
-uv pip install --python .venv --only-binary :all: -r requirements-lock.txt
-```
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) if needed. **Run every line in the block for your terminal.** The block creates the Python 3.12 environment, installs the pinned dependencies, and installs the project with the SciPy solver.
 
 **macOS or Linux**
 
 ```sh
+uv venv --managed-python --python 3.12 .venv
+uv pip install --python .venv --only-binary :all: -r requirements-lock.txt
 BME307_BUILD_NATIVE=0 uv pip install --python .venv --no-deps -e .
 ```
 
 **Windows PowerShell**
 
 ```powershell
+uv venv --managed-python --python 3.12 .venv
+uv pip install --python .venv --only-binary :all: -r requirements-lock.txt
 $env:BME307_BUILD_NATIVE = "0"
 uv pip install --python .venv --no-deps -e .
 Remove-Item Env:BME307_BUILD_NATIVE
