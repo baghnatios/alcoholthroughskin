@@ -91,10 +91,27 @@ For a quick render of the complete figure book using the archived study outputs,
 
 ## Compare the C++ and SciPy solver implementations
 
-This benchmark is optional. On macOS or Linux with a C++17 compiler installed, run:
+This benchmark requires a C++17 compiler. The two reproduction commands above work with the standard SciPy installation.
+
+**macOS**
+
+Use the Command Line Tools SDK when present. If you have full Xcode, the fallback uses the SDK selected by `xcrun`. If a preview SDK and linker are incompatible, set `SDKROOT` to an installed stable SDK before running this block.
+
+```sh
+sdk="${SDKROOT:-$(xcode-select -p)/SDKs/MacOSX.sdk}"
+if [ ! -d "$sdk" ]; then sdk="$(xcrun --sdk macosx --show-sdk-path)"; fi
+SDKROOT="$sdk" MACOSX_DEPLOYMENT_TARGET=11.0 BME307_BUILD_NATIVE=1 uv pip install --python .venv --no-deps --reinstall-package alcohol-diffusion -e .
+```
+
+**Linux**
 
 ```sh
 BME307_BUILD_NATIVE=1 uv pip install --python .venv --no-deps --reinstall-package alcohol-diffusion -e .
+```
+
+After building:
+
+```sh
 BME307_BACKEND=cpp uv run --no-project --python .venv python -m pytest -q
 uv run --no-project --python .venv python scripts/benchmark.py --threads 8 --batches 1 16 64 320 1024
 ```
