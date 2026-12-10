@@ -11,9 +11,16 @@
 
 See `source_manifest.json` for original Fairbairn filenames and source URLs and `external/README.md` for details on the timing inputs. Data retain their source attribution.
 
-## Raw S4 fallback
+## Raw S4 download
 
-If Git LFS is unavailable, use the [original S4 download](https://osf.io/download/ev2f7/?view_only=3554401322674c3ab33cecff2b7c27c9) and save it as `data/raw/tac_bac_merged.csv`, replacing the small Git LFS pointer. The original file is 709,373,216 bytes and its SHA-256 digest is:
+The full reproduction command downloads the published CSV when it is missing or when the checkout only has the Git LFS pointer. If the publisher is unreachable, a Git checkout can also fetch the file with [Git LFS](https://git-lfs.com/). Run these commands from the repository root:
+
+```sh
+git lfs install --local
+git lfs pull --include="data/raw/tac_bac_merged.csv"
+```
+
+For a manual download, use the [original S4 download](https://osf.io/download/ev2f7/?view_only=3554401322674c3ab33cecff2b7c27c9) and save it as `data/raw/tac_bac_merged.csv`, replacing the small Git LFS pointer. The original file is 709,373,216 bytes and its SHA-256 digest is:
 
 ```text
 c4774d764e07f81b0f6f058d0bd924868f62bd4c2ce7e0affed8cdac73c5dd9f

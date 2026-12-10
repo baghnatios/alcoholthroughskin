@@ -11,7 +11,7 @@ from resolution.physics import skin
 from resolution.study import Inverter, noise
 
 
-def figures(root, canvas, note, read):
+def figures(root, canvas, note, read, result):
     ink, teal, orange, grey = "#142F44", "#007F79", "#BB4E25", "#637582"
 
     t = np.arange(0, 542, 2.0)
@@ -59,7 +59,7 @@ def figures(root, canvas, note, read):
         eligible.append(((group.inverse - group.target).abs().mean(), session, group))
     eligible.sort(key=lambda item: (item[0], item[1]))
     _, session, group = eligible[len(eligible) // 2]
-    with np.load(root / "results/research/data/lab" / f"{session}.npz") as trace:
+    with np.load(result(f"research/data/lab/{session}.npz")) as trace:
         wrist_time, wrist_values = trace["time"], trace["y"]
     start = group.seconds.iloc[0]
     fig, (top, bottom) = stacked(canvas, "A held-out lab visit with measured breath references")

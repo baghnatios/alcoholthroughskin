@@ -1,6 +1,6 @@
 # Reproducing the results
 
-Run the setup and figure command in the root README first. The generated `output/figures/Figure sources.md` lists the exact source file for each graph. `scripts/course_figures.py` renders the figure book, and `scripts/presentation_figures.py` supplies the final matched reconstruction, held-out lab trace, minute-90 examples, uncertainty plot, and reference-sampling replay. Here is how the plotted inputs were produced.
+Use the setup and either reproduction command in the root README. The report command runs the solvers for the seven report figures. The full command rebuilds the study and renders the complete figure book. The generated `output/figures/Figure sources.md` lists the exact source file for each graph. `scripts/course_figures.py` renders the figure book, and `scripts/presentation_figures.py` supplies the final matched reconstruction, held-out lab trace, minute-90 examples, uncertainty plot, and reference-sampling replay. Here is how the plotted inputs were produced.
 
 | Experiment | Generator | Saved evidence |
 | --- | --- | --- |
@@ -23,7 +23,8 @@ python -m alcohol_diffusion.cli forward --out output/recomputed/forward
 python -m alcohol_diffusion.cli verify --out output/recomputed/verification
 python -m alcohol_diffusion.cli sensitivity --out output/recomputed/sensitivity
 python -m resolution.controlled --guarded --out output/recomputed/guarded
-python -m resolution.unequal_peaks --calibration output/recomputed/guarded/calibration.csv --out output/recomputed/unequal_peaks
+python -m resolution.unequal_peaks --calibration output/recomputed/guarded/calibration.csv --seed 3071130 --out output/recomputed/unequal_peaks
+python -m resolution.unequal_peaks --calibration output/recomputed/guarded/calibration.csv --seed 3071201 --out output/recomputed/unequal_peaks/confirmation
 python -m resolution.ambiguity --out output/recomputed/ambiguity
 python -m resolution.phase_study --out output/recomputed/phase_study
 python -m resolution.phase_study.sensitivity --out output/recomputed/phase_precision

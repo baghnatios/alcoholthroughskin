@@ -43,7 +43,7 @@ def run(root, out):
         root / "results/pitch_followup/human/heldout.csv",
         root / "data/raw/headspace/supplement.zip",
         root / "data/external/brobbin/peak_times.csv",
-        *Path(__file__).parent.glob("*.py"),
+        *(root / "src/resolution/phase_study").glob("*.py"),
         root / "requirements-lock.txt",
     ]
     record = dict(

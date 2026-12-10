@@ -15,6 +15,8 @@ from scipy.signal import find_peaks
 
 import presentation_figures
 
+from alcohol_diffusion.experiments import triangular
+from alcohol_diffusion.transport import bac_to_molar
 from resolution.controlled import pulses
 from resolution.physics import skin
 from resolution.study import Inverter, noise
@@ -23,7 +25,12 @@ from resolution.phase_study.calibration_choice import responses
 from resolution.phase_study.external_skyn import extract
 
 ROOT = Path(__file__).resolve().parents[1]
-R = ROOT / "results"
+ARCHIVED = ROOT / "results"
+REPORT_FIGURES = (
+    "01b_transport_model", "02_depth_time", "10_solver_convergence",
+    "16_matched_reconstruction", "04_inverse_vs_shift", "05_unequal_peaks",
+    "13_ambiguity",
+)
 INK = "#142F44"
 TEAL = "#007F79"
 RUST = "#BB4E25"
@@ -82,11 +89,17 @@ def key(f, ax, ncol=3):
     )
 
 
-def read(path):
-    return pd.read_csv(R / path)
+def figures(results=ARCHIVED, *, report_only=False):
+    def result(path):
+        path = results / path
+        if report_only and not path.exists():
+            # The full catalog is visited even when only report figures are saved.
+            return ARCHIVED / path.relative_to(results)
+        return path
 
+    def read(path):
+        return pd.read_csv(result(path))
 
-def figures():
     t = np.arange(0, 542, 2.0)
     k = skin(1.0, cells=40, chamber=True).kernel(120, len(t))
     b = pulses(t, 60, 28, 0.055)
@@ -114,36 +127,56 @@ def figures():
         "Numerically simulated nominal chamber response; controlled.pulses and physics.skin.",
     )
 
-    z = np.load(R / "forward/forward.npz")
-    f, (a,) = canvas("Ethanol reaches the outer skin later")
-    f.subplots_adjust(top=0.82, left=0.13, right=0.92)
-    im = a.pcolormesh(
-        z["time"] / 3600,
-        z["depth_m"] * 1e6,
-        z["concentration"].T,
-        cmap="magma",
-        shading="auto",
-        rasterized=True,
-    )
-    a.axhline(200, color="white", lw=1, ls="--")
-    a.set(
-        xlabel="Time since exposure began (h)",
-        ylabel="Depth from blood boundary (µm)",
-        xlim=(0, 10),
-        ylim=(0, 215),
-        yticks=[0, 50, 100, 150, 200],
-    )
-    a.text(
-        9.8, 207, "Stratum corneum", color="white", fontsize=11, ha="right", va="center"
-    )
-    a.text(9.8, 175, "Epidermis", color="white", fontsize=13, ha="right")
-    cb = f.colorbar(im, ax=a, pad=0.035)
-    cb.set_label("Tissue ethanol (mol/m³)")
-    note(
-        f,
-        "Simulated single exposure   ·   The dashed line marks the tissue interface at 200 µm.",
-    )
-    yield "02_depth_time", f, "Transport through skin", "results/forward/forward.npz"
+    z = np.load(result("forward/forward.npz"))
+    if report_only:
+        f, (time_axis, depth_axis) = plt.subplots(1, 2, figsize=(9, 3), layout="constrained")
+        hours = z["time"] / 3600
+        depth = z["depth_m"] * 1e6
+        concentration = z["concentration"]
+        time_axis.plot(hours, bac_to_molar(triangular(z["time"])), "--", label="Blood input")
+        time_axis.plot(hours, concentration[:, -1], label="Outer skin cell")
+        time_axis.axvline(5.5, color="0.65", lw=1)
+        time_axis.set(xlim=(0, 8), xlabel="Hours since exposure began",
+                      ylabel="Ethanol (mol/m³)", title="Blood and outer skin over time")
+        time_axis.legend(fontsize=8)
+        for hour, style in [(1, "-"), (2, "--"), (5.5, "-.")]:
+            sample = np.abs(hours - hour).argmin()
+            depth_axis.plot(depth, concentration[sample], style, label=f"{hour:g} h")
+        depth_axis.axvline(200, color="0.65", ls=":", lw=1)
+        depth_axis.set(xlim=(185, 215), xlabel="Depth from blood boundary (µm)",
+                       ylabel="Tissue ethanol (mol/m³)", title="Profiles near the skin surface")
+        depth_axis.legend(fontsize=8)
+        yield "02_depth_time", f, "Transport through skin", "results/forward/forward.npz"
+    else:
+        f, (a,) = canvas("Ethanol reaches the outer skin later")
+        f.subplots_adjust(top=0.82, left=0.13, right=0.92)
+        im = a.pcolormesh(
+            z["time"] / 3600,
+            z["depth_m"] * 1e6,
+            z["concentration"].T,
+            cmap="magma",
+            shading="auto",
+            rasterized=True,
+        )
+        a.axhline(200, color="white", lw=1, ls="--")
+        a.set(
+            xlabel="Time since exposure began (h)",
+            ylabel="Depth from blood boundary (µm)",
+            xlim=(0, 10),
+            ylim=(0, 215),
+            yticks=[0, 50, 100, 150, 200],
+        )
+        a.text(
+            9.8, 207, "Stratum corneum", color="white", fontsize=11, ha="right", va="center"
+        )
+        a.text(9.8, 175, "Epidermis", color="white", fontsize=13, ha="right")
+        cb = f.colorbar(im, ax=a, pad=0.035)
+        cb.set_label("Tissue ethanol (mol/m³)")
+        note(
+            f,
+            "Simulated single exposure   ·   The dashed line marks the tissue interface at 200 µm.",
+        )
+        yield "02_depth_time", f, "Transport through skin", "results/forward/forward.npz"
 
     f, axes = canvas("Working backward from a noisy wrist trace", 2)
     b = pulses(t, 90, 28, 0.055)
@@ -522,7 +555,7 @@ def figures():
     )
 
     f, axes = canvas("Different blood histories fit the same wrist observations", 2)
-    z = np.load(R / "research/ambiguity/bare_75.npz")
+    z = np.load(result("research/ambiguity/bare_75.npz"))
     tt = z["t"][::3]
     G = z["G"]
     yy = z["observed_whitened_units"]
@@ -704,14 +737,26 @@ def figures():
         "results/external_skyn/digitized_traces.csv; BACtrack validation chart 2.",
     )
 
-    yield from presentation_figures.figures(ROOT, canvas, note, read)
+    yield from presentation_figures.figures(ROOT, canvas, note, read, result)
 
 
-def render(out):
+def render(out, results=ARCHIVED, *, report_only=False):
+    if report_only:
+        for name in (
+            "forward/forward.npz", "verification/convergence.csv",
+            "pitch_followup/guarded/curves.csv", "pitch_followup/guarded/shift_settings.csv",
+            "unequal_peaks/limits.csv", "unequal_peaks/confirmation/limits.csv",
+            "research/ambiguity/bare_75.npz",
+        ):
+            if not (results / name).is_file():
+                raise FileNotFoundError(results / name)
     out.mkdir(exist_ok=True, parents=True)
     # Write every format from one Figure object so axes and labels agree.
     catalog = []
-    for name, fig, topic, source in figures():
+    for name, fig, topic, source in figures(results, report_only=report_only):
+        if report_only and name not in REPORT_FIGURES:
+            plt.close(fig)
+            continue
         for ext in ["png", "svg", "pdf"]:
             folder = out / ext
             folder.mkdir(exist_ok=True)
@@ -722,7 +767,7 @@ def render(out):
             )
         catalog.append((name, fig, topic, source))
         plt.close(fig)
-    catalog.sort(key=lambda item: item[0])
+    catalog.sort(key=lambda item: REPORT_FIGURES.index(item[0]) if report_only else item[0])
     with PdfPages(out / "Figure book.pdf") as book:
         for _, fig, _, _ in catalog:
             book.savefig(fig, dpi=160)
@@ -756,4 +801,7 @@ def render(out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT / "output" / "figures")
-    render(parser.parse_args().out)
+    parser.add_argument("--results", type=Path, default=ARCHIVED)
+    parser.add_argument("--report-only", action="store_true")
+    args = parser.parse_args()
+    render(args.out, args.results, report_only=args.report_only)
