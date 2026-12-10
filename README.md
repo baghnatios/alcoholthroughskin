@@ -63,7 +63,17 @@ uv run --no-project --python .venv python -m pytest -q
 uv run --no-project --python .venv python scripts/reproduce.py report --out output/report-run
 ```
 
-Open `output/report-run/figures/Figure book.pdf`. Its seven pages follow report figure order. The folder also contains PNG, SVG, and PDF files for each figure. The run solves transport over time and depth, checks mesh and time-step convergence, sweeps the physical parameters, runs the guarded inverse-versus-shift experiment, repeats the unequal-peak experiment with both report seeds, and solves the alternative-history bounds. The figure renderer uses those new results and solves the example reconstruction itself. Figure 1 is the model schematic. This run needs only the inputs in the normal Git checkout.
+**Find the report PDF in the same repository folder where you ran the command.** In the VS Code Explorer, expand **output → report-run → figures**, then open **Figure book.pdf**. This is the folder containing this README and `scripts/`, even if you cloned it inside another folder with a similar name.
+
+You can also open the PDF directly from the same terminal:
+
+| Terminal | Open the report PDF |
+| --- | --- |
+| macOS | `open "output/report-run/figures/Figure book.pdf"` |
+| Linux | `xdg-open "output/report-run/figures/Figure book.pdf"` |
+| Windows PowerShell | `Invoke-Item "output/report-run/figures/Figure book.pdf"` |
+
+Its seven pages follow report figure order. The folder also contains PNG, SVG, and PDF files for each figure. The run solves transport over time and depth, checks mesh and time-step convergence, sweeps the physical parameters, runs the guarded inverse-versus-shift experiment, repeats the unequal-peak experiment with both report seeds, and solves the alternative-history bounds. The figure renderer uses those new results and solves the example reconstruction itself. Figure 1 is the model schematic. This run needs only the inputs in the normal Git checkout.
 
 | Figure | File stem |
 | --- | --- |
@@ -85,7 +95,9 @@ uv run --no-project --python .venv python scripts/reproduce.py full --out output
 
 If OSF is blocked on your network, use the [data guide](data/README.md) to fetch the CSV with Git LFS or place a separately downloaded copy in `data/raw/`. Once the packages and inputs are present, the runs can execute offline.
 
-Open `output/full-run/figures/Figure book.pdf`. The numerical outputs and logs are in sibling folders under `output/full-run/`. Use a new `--out` directory name each time so earlier results are preserved.
+**Find the full PDF in the VS Code Explorer under output → full-run → figures → Figure book.pdf.** For the terminal commands above, replace `report-run` with `full-run`. If you supplied a different `--out` path, open `figures/Figure book.pdf` inside that directory.
+
+The numerical outputs and logs are in sibling folders under `output/full-run/`. Use a new `--out` directory name each time so earlier results are preserved.
 
 For a quick render of the complete figure book using the archived study outputs, run `uv run --no-project --python .venv python scripts/course_figures.py`. This runs the illustrative solver examples and reads the archived tables for the larger experiments. Its output is `output/figures/`.
 
